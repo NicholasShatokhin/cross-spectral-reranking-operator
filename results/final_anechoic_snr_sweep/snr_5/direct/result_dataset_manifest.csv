@@ -1,0 +1,11 @@
+repeat,train_seed,validation_seed,test_seed,train_count,validation_count,test_count,nsrc_exact,grid,min_sep_deg,thresholds,cnn_phys,w_phys,cnn_cross_spectral,w_cs,cs_bins,cs_peak_window,cs_temperature,cs_ridge,cs_warmup_epochs,cs_diffuse,cs_huber_delta,cs_welch_nfft,cs_hybrid_rerank,cs_gate_list
+0,2702414461,2988606078,3274801791,3000,2000,4000,3,180,10,<<A.fair_thresholds<<,0,0,0,0,24,4,0.35,1e-05,2,0,0,0,0,<<A.cs_gate_list<<
+1,2701284542,2989704381,3273671868,3000,2000,4000,3,180,10,<<A.fair_thresholds<<,0,0,0,0,24,4,0.35,1e-05,2,0,0,0,0,<<A.cs_gate_list<<
+2,2704348931,2986346240,3272804097,3000,2000,4000,3,180,10,<<A.fair_thresholds<<,0,0,0,0,24,4,0.35,1e-05,2,0,0,0,0,<<A.cs_gate_list<<
+3,2703350084,2987444551,3271805254,3000,2000,4000,3,180,10,<<A.fair_thresholds<<,0,0,0,0,24,4,0.35,1e-05,2,0,0,0,0,<<A.cs_gate_list<<
+4,2706414473,2992737162,3279063947,3000,2000,4000,3,180,10,<<A.fair_thresholds<<,0,0,0,0,24,4,0.35,1e-05,2,0,0,0,0,<<A.cs_gate_list<<
+5,2705808842,2994097609,3278196168,3000,2000,4000,3,180,10,<<A.fair_thresholds<<,0,0,0,0,24,4,0.35,1e-05,2,0,0,0,0,<<A.cs_gate_list<<
+6,2708987919,2990993420,3277189133,3000,2000,4000,3,180,10,<<A.fair_thresholds<<,0,0,0,0,24,4,0.35,1e-05,2,0,0,0,0,<<A.cs_gate_list<<
+7,2707858000,2992091731,3276059218,3000,2000,4000,3,180,10,<<A.fair_thresholds<<,0,0,0,0,24,4,0.35,1e-05,2,0,0,0,0,<<A.cs_gate_list<<
+8,2710922389,2997122198,3283580055,3000,2000,4000,3,180,10,<<A.fair_thresholds<<,0,0,0,0,24,4,0.35,1e-05,2,0,0,0,0,<<A.cs_gate_list<<
+9,2709792470,2998220501,3282450132,3000,2000,4000,3,180,10,<<A.fair_thresholds<<,0,0,0,0,24,4,0.35,1e-05,2,0,0,0,0,<<A.cs_gate_list<<

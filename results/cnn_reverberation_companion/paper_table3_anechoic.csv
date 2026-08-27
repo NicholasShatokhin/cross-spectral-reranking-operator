@@ -1,0 +1,6 @@
+method,precision_5,recall_5,f1_5,matched_mae_deg,fn_penalized_mae_deg
+consistency-only,0.944,0.941,0.943,5.25,5.82
+SRP×consistency,0.952,0.893,0.922,4.51,10.10
+CNN-geometry,0.912,0.849,0.879,8.01,14.13
+CNN-plain,0.909,0.849,0.878,8.53,14.26
+SRP-PHAT,0.889,0.866,0.877,9.76,12.59

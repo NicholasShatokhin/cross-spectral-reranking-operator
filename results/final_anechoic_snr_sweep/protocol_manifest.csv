@@ -1,0 +1,2 @@
+preset,train,val,test,epochs,repeats,cnn_grid,cnn_channels,signal_mode,nsrc_exact,snr_values
+paper,3000,2000,4000,15,10,180,16,harmonic,3,"-10 -5 0 5 10 20 30"

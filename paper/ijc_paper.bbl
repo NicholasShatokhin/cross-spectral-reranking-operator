@@ -1,0 +1,1200 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{knapp1976}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=082ea66d479ad767996793afdd21b744}{%
+           family={Knapp},
+           familyi={K\bibinitperiod},
+           given={Charles\bibnamedelima H.},
+           giveni={C\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{hash=123ab4c2a7ebc8548c35885cf63f2ef1}{%
+           family={Carter},
+           familyi={C\bibinitperiod},
+           given={G.\bibnamedelimi Clifford},
+           giveni={G\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \strng{namehash}{08e2cf113194610330a8922d236248b2}
+      \strng{fullhash}{08e2cf113194610330a8922d236248b2}
+      \strng{fullhashraw}{08e2cf113194610330a8922d236248b2}
+      \strng{bibnamehash}{08e2cf113194610330a8922d236248b2}
+      \strng{authorbibnamehash}{08e2cf113194610330a8922d236248b2}
+      \strng{authornamehash}{08e2cf113194610330a8922d236248b2}
+      \strng{authorfullhash}{08e2cf113194610330a8922d236248b2}
+      \strng{authorfullhashraw}{08e2cf113194610330a8922d236248b2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Transactions on Acoustics, Speech, and Signal Processing}
+      \field{number}{4}
+      \field{title}{The generalized correlation method for estimation of time delay}
+      \field{volume}{24}
+      \field{year}{1976}
+      \field{pages}{320\bibrangedash 327}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1109/TASSP.1976.1162830
+      \endverb
+    \endentry
+    \entry{dibiase2001}{incollection}{}{}
+      \name{author}{3}{}{%
+        {{hash=af54170075a70264d939c859ec1a7ed3}{%
+           family={DiBiase},
+           familyi={D\bibinitperiod},
+           given={Joseph\bibnamedelima H.},
+           giveni={J\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{hash=42839b79b490c358ad1582e5d33a7c16}{%
+           family={Silverman},
+           familyi={S\bibinitperiod},
+           given={Harvey\bibnamedelima F.},
+           giveni={H\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+        {{hash=03fb4303c0c573ef537e176ff47c2368}{%
+           family={Brandstein},
+           familyi={B\bibinitperiod},
+           given={Michael\bibnamedelima S.},
+           giveni={M\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \name{editor}{2}{}{%
+        {{hash=03fb4303c0c573ef537e176ff47c2368}{%
+           family={Brandstein},
+           familyi={B\bibinitperiod},
+           given={Michael\bibnamedelima S.},
+           giveni={M\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=27c864e94921e68f46e2f277db4e717f}{%
+           family={Ward},
+           familyi={W\bibinitperiod},
+           given={Darren\bibnamedelima B.},
+           giveni={D\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Berlin}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{28fffc59ab5345bf5220c186fceb81aa}
+      \strng{fullhash}{1d5d575b245f8ff461456c8ec77096db}
+      \strng{fullhashraw}{1d5d575b245f8ff461456c8ec77096db}
+      \strng{bibnamehash}{1d5d575b245f8ff461456c8ec77096db}
+      \strng{authorbibnamehash}{1d5d575b245f8ff461456c8ec77096db}
+      \strng{authornamehash}{28fffc59ab5345bf5220c186fceb81aa}
+      \strng{authorfullhash}{1d5d575b245f8ff461456c8ec77096db}
+      \strng{authorfullhashraw}{1d5d575b245f8ff461456c8ec77096db}
+      \strng{editorbibnamehash}{a6da3bb579330d2827bf5f9973acb77a}
+      \strng{editornamehash}{a6da3bb579330d2827bf5f9973acb77a}
+      \strng{editorfullhash}{a6da3bb579330d2827bf5f9973acb77a}
+      \strng{editorfullhashraw}{a6da3bb579330d2827bf5f9973acb77a}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Microphone Arrays: Signal Processing Techniques and Applications}
+      \field{chapter}{8}
+      \field{title}{Robust localization in reverberant rooms}
+      \field{year}{2001}
+      \field{pages}{157\bibrangedash 180}
+      \range{pages}{24}
+    \endentry
+    \entry{grinstein2024tutorial}{article}{}{}
+      \name{author}{8}{}{%
+        {{hash=fe2c34b152ab984bac3de9851674cbde}{%
+           family={Grinstein},
+           familyi={G\bibinitperiod},
+           given={Eric},
+           giveni={E\bibinitperiod}}}%
+        {{hash=caa6ac8e19a9ed4db4c2f08e8be95fe3}{%
+           family={Tengan},
+           familyi={T\bibinitperiod},
+           given={Elisa},
+           giveni={E\bibinitperiod}}}%
+        {{hash=6d275d6ca63a254494369a16d48e7061}{%
+           family={Çakmak},
+           familyi={Ç\bibinitperiod},
+           given={Bilgesu},
+           giveni={B\bibinitperiod}}}%
+        {{hash=564e69104d3ff51e10d38aeb0be0f5fe}{%
+           family={Dietzen},
+           familyi={D\bibinitperiod},
+           given={Thomas},
+           giveni={T\bibinitperiod}}}%
+        {{hash=9f9ab8b2757a3d47b60ebd885dbbd8b2}{%
+           family={Nunes},
+           familyi={N\bibinitperiod},
+           given={Leonardo},
+           giveni={L\bibinitperiod}}}%
+        {{hash=f7a75828cef55faa26ebd7abbba85baa}{%
+           family={Waterschoot},
+           familyi={W\bibinitperiod},
+           given={Toon},
+           giveni={T\bibinitperiod},
+           prefix={van},
+           prefixi={v\bibinitperiod}}}%
+        {{hash=6bec7b9144181b0f261fc7472bed5377}{%
+           family={Brookes},
+           familyi={B\bibinitperiod},
+           given={Mike},
+           giveni={M\bibinitperiod}}}%
+        {{hash=6c3475ece847555e2b3e28d0d739eacf}{%
+           family={Naylor},
+           familyi={N\bibinitperiod},
+           given={Patrick\bibnamedelima A.},
+           giveni={P\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \strng{namehash}{dff245e81bbc5b6b2dcb076e57b0a072}
+      \strng{fullhash}{e17ec77be163ad2007e88a4a14d17291}
+      \strng{fullhashraw}{e17ec77be163ad2007e88a4a14d17291}
+      \strng{bibnamehash}{dff245e81bbc5b6b2dcb076e57b0a072}
+      \strng{authorbibnamehash}{dff245e81bbc5b6b2dcb076e57b0a072}
+      \strng{authornamehash}{dff245e81bbc5b6b2dcb076e57b0a072}
+      \strng{authorfullhash}{e17ec77be163ad2007e88a4a14d17291}
+      \strng{authorfullhashraw}{e17ec77be163ad2007e88a4a14d17291}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{59}
+      \field{journaltitle}{EURASIP Journal on Audio, Speech, and Music Processing}
+      \field{title}{Steered response power for sound source localization: A tutorial review}
+      \field{volume}{2024}
+      \field{year}{2024}
+      \verb{doi}
+      \verb 10.1186/s13636-024-00377-z
+      \endverb
+    \endentry
+    \entry{diazguerra2020cancellation}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=81079a639690ac897e2373f52b666793}{%
+           family={Diaz-Guerra},
+           familyi={D\bibinithyphendelim G\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod}}}%
+        {{hash=63ece04b00e6d1c0616d8d72f66d63f5}{%
+           family={Beltran},
+           familyi={B\bibinitperiod},
+           given={José\bibnamedelima R.},
+           giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+      }
+      \strng{namehash}{2a90332fce9bec1dd0d96178b9f23713}
+      \strng{fullhash}{2a90332fce9bec1dd0d96178b9f23713}
+      \strng{fullhashraw}{2a90332fce9bec1dd0d96178b9f23713}
+      \strng{bibnamehash}{2a90332fce9bec1dd0d96178b9f23713}
+      \strng{authorbibnamehash}{2a90332fce9bec1dd0d96178b9f23713}
+      \strng{authornamehash}{2a90332fce9bec1dd0d96178b9f23713}
+      \strng{authorfullhash}{2a90332fce9bec1dd0d96178b9f23713}
+      \strng{authorfullhashraw}{2a90332fce9bec1dd0d96178b9f23713}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{107442}
+      \field{journaltitle}{Signal Processing}
+      \field{title}{Source cancellation in cross-correlation functions for broadband multisource {DOA} estimation}
+      \field{volume}{170}
+      \field{year}{2020}
+      \verb{doi}
+      \verb 10.1016/j.sigpro.2019.107442
+      \endverb
+    \endentry
+    \entry{ryaby2025overview}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=179a1b2b1dd15b80fb5d3c3665be835c}{%
+           family={Ryaby},
+           familyi={R\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+        {{hash=f3336b71ef11c141361f848cd6bd351d}{%
+           family={Shatokhin},
+           familyi={S\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{d16f8c44ca1b971fea23bb2af448fe9c}
+      \strng{fullhash}{d16f8c44ca1b971fea23bb2af448fe9c}
+      \strng{fullhashraw}{d16f8c44ca1b971fea23bb2af448fe9c}
+      \strng{bibnamehash}{d16f8c44ca1b971fea23bb2af448fe9c}
+      \strng{authorbibnamehash}{d16f8c44ca1b971fea23bb2af448fe9c}
+      \strng{authornamehash}{d16f8c44ca1b971fea23bb2af448fe9c}
+      \strng{authorfullhash}{d16f8c44ca1b971fea23bb2af448fe9c}
+      \strng{authorfullhashraw}{d16f8c44ca1b971fea23bb2af448fe9c}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Problems of Informatization and Control}
+      \field{number}{84}
+      \field{title}{Overview of methods for determining the location of sound sources}
+      \field{volume}{4}
+      \field{year}{2025}
+      \field{pages}{103\bibrangedash 121}
+      \range{pages}{19}
+      \verb{doi}
+      \verb 10.18372/2073-4751.84.20901
+      \endverb
+    \endentry
+    \entry{brandstein1997practical}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=03fb4303c0c573ef537e176ff47c2368}{%
+           family={Brandstein},
+           familyi={B\bibinitperiod},
+           given={Michael\bibnamedelima S.},
+           giveni={M\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=42839b79b490c358ad1582e5d33a7c16}{%
+           family={Silverman},
+           familyi={S\bibinitperiod},
+           given={Harvey\bibnamedelima F.},
+           giveni={H\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+      }
+      \strng{namehash}{38fab355c73929a035eb4a62951be4cb}
+      \strng{fullhash}{38fab355c73929a035eb4a62951be4cb}
+      \strng{fullhashraw}{38fab355c73929a035eb4a62951be4cb}
+      \strng{bibnamehash}{38fab355c73929a035eb4a62951be4cb}
+      \strng{authorbibnamehash}{38fab355c73929a035eb4a62951be4cb}
+      \strng{authornamehash}{38fab355c73929a035eb4a62951be4cb}
+      \strng{authorfullhash}{38fab355c73929a035eb4a62951be4cb}
+      \strng{authorfullhashraw}{38fab355c73929a035eb4a62951be4cb}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Computer Speech and Language}
+      \field{number}{2}
+      \field{title}{A practical methodology for speech source localization with microphone arrays}
+      \field{volume}{11}
+      \field{year}{1997}
+      \field{pages}{91\bibrangedash 126}
+      \range{pages}{36}
+      \verb{doi}
+      \verb 10.1006/csla.1996.0024
+      \endverb
+    \endentry
+    \entry{cobos2011modified}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=735df6a972d590a4e74909096c494c67}{%
+           family={Cobos},
+           familyi={C\bibinitperiod},
+           given={Maximo},
+           giveni={M\bibinitperiod}}}%
+        {{hash=6b0d0539eb33dc70a0b33a750fbd0988}{%
+           family={Marti},
+           familyi={M\bibinitperiod},
+           given={Amparo},
+           giveni={A\bibinitperiod}}}%
+        {{hash=ee1186da954b34ed750dbdcdbd3d4de9}{%
+           family={Lopez},
+           familyi={L\bibinitperiod},
+           given={Jose\bibnamedelima J.},
+           giveni={J\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \strng{namehash}{f1e25da5d370f23d7ddb16ac5d347c88}
+      \strng{fullhash}{644ad1697040967ad54c961440d74fc6}
+      \strng{fullhashraw}{644ad1697040967ad54c961440d74fc6}
+      \strng{bibnamehash}{644ad1697040967ad54c961440d74fc6}
+      \strng{authorbibnamehash}{644ad1697040967ad54c961440d74fc6}
+      \strng{authornamehash}{f1e25da5d370f23d7ddb16ac5d347c88}
+      \strng{authorfullhash}{644ad1697040967ad54c961440d74fc6}
+      \strng{authorfullhashraw}{644ad1697040967ad54c961440d74fc6}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Signal Processing Letters}
+      \field{number}{1}
+      \field{title}{A modified SRP-PHAT functional for robust real-time sound source localization with scalable spatial sampling}
+      \field{volume}{18}
+      \field{year}{2011}
+      \field{pages}{71\bibrangedash 74}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1109/LSP.2010.2091502
+      \endverb
+    \endentry
+    \entry{nunes2014steered}{article}{}{}
+      \name{author}{8}{}{%
+        {{hash=0c5929b9e9978b9b41cb15d5d276982c}{%
+           family={Nunes},
+           familyi={N\bibinitperiod},
+           given={Leonardo\bibnamedelima O.},
+           giveni={L\bibinitperiod\bibinitdelim O\bibinitperiod}}}%
+        {{hash=c25c764f6dca4ce0c803557dd395eb77}{%
+           family={Martins},
+           familyi={M\bibinitperiod},
+           given={Wallace\bibnamedelima A.},
+           giveni={W\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=eae5853235ad1879c35c8d4f93d5fd5a}{%
+           family={Lima},
+           familyi={L\bibinitperiod},
+           given={Markus\bibnamedelimb V.\bibnamedelimi S.},
+           giveni={M\bibinitperiod\bibinitdelim V\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=69b03f0fc3e22d77740ec85da9c5b246}{%
+           family={Biscainho},
+           familyi={B\bibinitperiod},
+           given={Luiz\bibnamedelimb W.\bibnamedelimi P.},
+           giveni={L\bibinitperiod\bibinitdelim W\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=44d9faf464691275a4bacbe7275e2491}{%
+           family={Costa},
+           familyi={C\bibinitperiod},
+           given={Maurício\bibnamedelimb V.\bibnamedelimi M.},
+           giveni={M\bibinitperiod\bibinitdelim V\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=e9a42d5566b9889073aff3119923d61c}{%
+           family={Gonçalves},
+           familyi={G\bibinitperiod},
+           given={Felipe\bibnamedelima M.},
+           giveni={F\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=5317a9881d193680142ce9ee053cde60}{%
+           family={Said},
+           familyi={S\bibinitperiod},
+           given={Amir},
+           giveni={A\bibinitperiod}}}%
+        {{hash=730eaa6c373e62d5aac31aa83550c49b}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Bowon},
+           giveni={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{5467cdda5d177149f97b511281257e9f}
+      \strng{fullhash}{18ad9427b7c7ea0d44118b948fe4315e}
+      \strng{fullhashraw}{18ad9427b7c7ea0d44118b948fe4315e}
+      \strng{bibnamehash}{5467cdda5d177149f97b511281257e9f}
+      \strng{authorbibnamehash}{5467cdda5d177149f97b511281257e9f}
+      \strng{authornamehash}{5467cdda5d177149f97b511281257e9f}
+      \strng{authorfullhash}{18ad9427b7c7ea0d44118b948fe4315e}
+      \strng{authorfullhashraw}{18ad9427b7c7ea0d44118b948fe4315e}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Transactions on Signal Processing}
+      \field{number}{19}
+      \field{title}{A steered-response power algorithm employing hierarchical search for acoustic source localization using microphone arrays}
+      \field{volume}{62}
+      \field{year}{2014}
+      \field{pages}{5171\bibrangedash 5183}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1109/TSP.2014.2336636
+      \endverb
+    \endentry
+    \entry{salvati2018sensitivity}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=9e1aa2b65c9a849b71b6b0d0b9e27840}{%
+           family={Salvati},
+           familyi={S\bibinitperiod},
+           given={Daniele},
+           giveni={D\bibinitperiod}}}%
+        {{hash=ece11771a4ae4f91091021b2d5544a40}{%
+           family={Drioli},
+           familyi={D\bibinitperiod},
+           given={Carlo},
+           giveni={C\bibinitperiod}}}%
+        {{hash=f8e8a89dd3db54e10c17319426973ce2}{%
+           family={Foresti},
+           familyi={F\bibinitperiod},
+           given={Gian\bibnamedelima Luca},
+           giveni={G\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+      }
+      \strng{namehash}{7b576ad2944a208ba3af37178cbff5cc}
+      \strng{fullhash}{38a7f019ffeaa346da015382ef438b4c}
+      \strng{fullhashraw}{38a7f019ffeaa346da015382ef438b4c}
+      \strng{bibnamehash}{38a7f019ffeaa346da015382ef438b4c}
+      \strng{authorbibnamehash}{38a7f019ffeaa346da015382ef438b4c}
+      \strng{authornamehash}{7b576ad2944a208ba3af37178cbff5cc}
+      \strng{authorfullhash}{38a7f019ffeaa346da015382ef438b4c}
+      \strng{authorfullhashraw}{38a7f019ffeaa346da015382ef438b4c}
+      \field{extraname}{1}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Signal Processing}
+      \field{title}{Sensitivity-based region selection in the steered response power algorithm}
+      \field{volume}{153}
+      \field{year}{2018}
+      \field{pages}{1\bibrangedash 10}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1016/j.sigpro.2018.07.002
+      \endverb
+    \endentry
+    \entry{schmidt1986}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=a78bd8f2f9d0e921d4c3f4cde1d1cd0b}{%
+           family={Schmidt},
+           familyi={S\bibinitperiod},
+           given={Ralph\bibnamedelima O.},
+           giveni={R\bibinitperiod\bibinitdelim O\bibinitperiod}}}%
+      }
+      \strng{namehash}{a78bd8f2f9d0e921d4c3f4cde1d1cd0b}
+      \strng{fullhash}{a78bd8f2f9d0e921d4c3f4cde1d1cd0b}
+      \strng{fullhashraw}{a78bd8f2f9d0e921d4c3f4cde1d1cd0b}
+      \strng{bibnamehash}{a78bd8f2f9d0e921d4c3f4cde1d1cd0b}
+      \strng{authorbibnamehash}{a78bd8f2f9d0e921d4c3f4cde1d1cd0b}
+      \strng{authornamehash}{a78bd8f2f9d0e921d4c3f4cde1d1cd0b}
+      \strng{authorfullhash}{a78bd8f2f9d0e921d4c3f4cde1d1cd0b}
+      \strng{authorfullhashraw}{a78bd8f2f9d0e921d4c3f4cde1d1cd0b}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Transactions on Antennas and Propagation}
+      \field{number}{3}
+      \field{title}{Multiple emitter location and signal parameter estimation}
+      \field{volume}{34}
+      \field{year}{1986}
+      \field{pages}{276\bibrangedash 280}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1109/TAP.1986.1143830
+      \endverb
+    \endentry
+    \entry{grumiaux2022}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=5f32637dafd2043cb85aea753926c169}{%
+           family={Grumiaux},
+           familyi={G\bibinitperiod},
+           given={Pierre-Amaury},
+           giveni={P\bibinithyphendelim A\bibinitperiod}}}%
+        {{hash=2dd97c2014c6f9315c2bbf482b4e305d}{%
+           family={Kitić},
+           familyi={K\bibinitperiod},
+           given={Sr{đ}an},
+           giveni={S\bibinitperiod}}}%
+        {{hash=90d860edd4de0d85574a26aecb7d08ea}{%
+           family={Girin},
+           familyi={G\bibinitperiod},
+           given={Laurent},
+           giveni={L\bibinitperiod}}}%
+        {{hash=e3a815b9c490f7abc147cba44cab59b3}{%
+           family={Guérin},
+           familyi={G\bibinitperiod},
+           given={Alexandre},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{740d0b8f662bfd402d34868ff0013954}
+      \strng{fullhash}{5f4fd083d23f09474abcd4095a1c0907}
+      \strng{fullhashraw}{5f4fd083d23f09474abcd4095a1c0907}
+      \strng{bibnamehash}{5f4fd083d23f09474abcd4095a1c0907}
+      \strng{authorbibnamehash}{5f4fd083d23f09474abcd4095a1c0907}
+      \strng{authornamehash}{740d0b8f662bfd402d34868ff0013954}
+      \strng{authorfullhash}{5f4fd083d23f09474abcd4095a1c0907}
+      \strng{authorfullhashraw}{5f4fd083d23f09474abcd4095a1c0907}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Journal of the Acoustical Society of America}
+      \field{number}{1}
+      \field{title}{A survey of sound source localization with deep learning methods}
+      \field{volume}{152}
+      \field{year}{2022}
+      \field{pages}{107\bibrangedash 151}
+      \range{pages}{45}
+      \verb{doi}
+      \verb 10.1121/10.0011809
+      \endverb
+    \endentry
+    \entry{adavanne2018seld}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=870f70091d6ad5369aea709e3f5a8448}{%
+           family={Adavanne},
+           familyi={A\bibinitperiod},
+           given={Sharath},
+           giveni={S\bibinitperiod}}}%
+        {{hash=80b90d7545ef0d41ca92683fbbeb799c}{%
+           family={Politis},
+           familyi={P\bibinitperiod},
+           given={Archontis},
+           giveni={A\bibinitperiod}}}%
+        {{hash=29af39374a67a4358f79113de3ced6e2}{%
+           family={Nikunen},
+           familyi={N\bibinitperiod},
+           given={Joonas},
+           giveni={J\bibinitperiod}}}%
+        {{hash=57782ed29cdf64f4eca2ebe4cebed0f2}{%
+           family={Virtanen},
+           familyi={V\bibinitperiod},
+           given={Tuomas},
+           giveni={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{8a7f833fbc3a4ce4c0a14ad6e94bf367}
+      \strng{fullhash}{c3b571e054a6863a4c5f6e55d7268b64}
+      \strng{fullhashraw}{c3b571e054a6863a4c5f6e55d7268b64}
+      \strng{bibnamehash}{c3b571e054a6863a4c5f6e55d7268b64}
+      \strng{authorbibnamehash}{c3b571e054a6863a4c5f6e55d7268b64}
+      \strng{authornamehash}{8a7f833fbc3a4ce4c0a14ad6e94bf367}
+      \strng{authorfullhash}{c3b571e054a6863a4c5f6e55d7268b64}
+      \strng{authorfullhashraw}{c3b571e054a6863a4c5f6e55d7268b64}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Journal of Selected Topics in Signal Processing}
+      \field{number}{1}
+      \field{title}{Sound event localization and detection of overlapping sources using convolutional recurrent neural networks}
+      \field{volume}{13}
+      \field{year}{2019}
+      \field{pages}{34\bibrangedash 48}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1109/JSTSP.2018.2885636
+      \endverb
+    \endentry
+    \entry{chakrabarty2019multispeaker}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=12e65489d8ed14f67cde68a27e5a82e6}{%
+           family={Chakrabarty},
+           familyi={C\bibinitperiod},
+           given={Soumitro},
+           giveni={S\bibinitperiod}}}%
+        {{hash=931f512188e698674079e7d17ee399a7}{%
+           family={Habets},
+           familyi={H\bibinitperiod},
+           given={Emanuël\bibnamedelimb A.\bibnamedelimi P.},
+           giveni={E\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+      }
+      \strng{namehash}{969b1925a968918a3e14535308dc0a8d}
+      \strng{fullhash}{969b1925a968918a3e14535308dc0a8d}
+      \strng{fullhashraw}{969b1925a968918a3e14535308dc0a8d}
+      \strng{bibnamehash}{969b1925a968918a3e14535308dc0a8d}
+      \strng{authorbibnamehash}{969b1925a968918a3e14535308dc0a8d}
+      \strng{authornamehash}{969b1925a968918a3e14535308dc0a8d}
+      \strng{authorfullhash}{969b1925a968918a3e14535308dc0a8d}
+      \strng{authorfullhashraw}{969b1925a968918a3e14535308dc0a8d}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Journal of Selected Topics in Signal Processing}
+      \field{number}{1}
+      \field{title}{Multi-speaker DOA estimation using deep convolutional networks trained with noise signals}
+      \field{volume}{13}
+      \field{year}{2019}
+      \field{pages}{8\bibrangedash 21}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1109/JSTSP.2019.2901664
+      \endverb
+    \endentry
+    \entry{salvati2018cnn}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=9e1aa2b65c9a849b71b6b0d0b9e27840}{%
+           family={Salvati},
+           familyi={S\bibinitperiod},
+           given={Daniele},
+           giveni={D\bibinitperiod}}}%
+        {{hash=ece11771a4ae4f91091021b2d5544a40}{%
+           family={Drioli},
+           familyi={D\bibinitperiod},
+           given={Carlo},
+           giveni={C\bibinitperiod}}}%
+        {{hash=f8e8a89dd3db54e10c17319426973ce2}{%
+           family={Foresti},
+           familyi={F\bibinitperiod},
+           given={Gian\bibnamedelima Luca},
+           giveni={G\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+      }
+      \strng{namehash}{7b576ad2944a208ba3af37178cbff5cc}
+      \strng{fullhash}{38a7f019ffeaa346da015382ef438b4c}
+      \strng{fullhashraw}{38a7f019ffeaa346da015382ef438b4c}
+      \strng{bibnamehash}{38a7f019ffeaa346da015382ef438b4c}
+      \strng{authorbibnamehash}{38a7f019ffeaa346da015382ef438b4c}
+      \strng{authornamehash}{7b576ad2944a208ba3af37178cbff5cc}
+      \strng{authorfullhash}{38a7f019ffeaa346da015382ef438b4c}
+      \strng{authorfullhashraw}{38a7f019ffeaa346da015382ef438b4c}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Transactions on Emerging Topics in Computational Intelligence}
+      \field{number}{2}
+      \field{title}{Exploiting CNNs for improving acoustic source localization in noisy and reverberant conditions}
+      \field{volume}{2}
+      \field{year}{2018}
+      \field{pages}{103\bibrangedash 116}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1109/TETCI.2017.2775237
+      \endverb
+    \endentry
+    \entry{bohlender2021temporal}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=25dc64d26f93b5376199a737024122a7}{%
+           family={Bohlender},
+           familyi={B\bibinitperiod},
+           given={Alexander},
+           giveni={A\bibinitperiod}}}%
+        {{hash=4bd72dac1e5283a039f8f1cffa6d7e29}{%
+           family={Spriet},
+           familyi={S\bibinitperiod},
+           given={Ann},
+           giveni={A\bibinitperiod}}}%
+        {{hash=5297853667ee56e39a089767e5934758}{%
+           family={Tirry},
+           familyi={T\bibinitperiod},
+           given={Wouter},
+           giveni={W\bibinitperiod}}}%
+        {{hash=7e78bfb6d52fb87127b20af949cb091f}{%
+           family={Madhu},
+           familyi={M\bibinitperiod},
+           given={Nilesh},
+           giveni={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{f0e8bfb23ef6d31995ce2e1fbf2fbbcb}
+      \strng{fullhash}{f380f2e51110a142f81813344f7aa635}
+      \strng{fullhashraw}{f380f2e51110a142f81813344f7aa635}
+      \strng{bibnamehash}{f380f2e51110a142f81813344f7aa635}
+      \strng{authorbibnamehash}{f380f2e51110a142f81813344f7aa635}
+      \strng{authornamehash}{f0e8bfb23ef6d31995ce2e1fbf2fbbcb}
+      \strng{authorfullhash}{f380f2e51110a142f81813344f7aa635}
+      \strng{authorfullhashraw}{f380f2e51110a142f81813344f7aa635}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE/ACM Transactions on Audio, Speech, and Language Processing}
+      \field{title}{Exploiting temporal context in CNN based multisource DOA estimation}
+      \field{volume}{29}
+      \field{year}{2021}
+      \field{pages}{1594\bibrangedash 1608}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1109/TASLP.2021.3073045
+      \endverb
+    \endentry
+    \entry{diazguerra2021cross3d}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=81079a639690ac897e2373f52b666793}{%
+           family={Diaz-Guerra},
+           familyi={D\bibinithyphendelim G\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod}}}%
+        {{hash=6ca4e9d303feb641f8307910152b9843}{%
+           family={Miguel},
+           familyi={M\bibinitperiod},
+           given={Antonio},
+           giveni={A\bibinitperiod}}}%
+        {{hash=63ece04b00e6d1c0616d8d72f66d63f5}{%
+           family={Beltran},
+           familyi={B\bibinitperiod},
+           given={José\bibnamedelima R.},
+           giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+      }
+      \strng{namehash}{f321182af8666f6f820218c0451c586e}
+      \strng{fullhash}{b20b3c8831b85472f5c5b7a2f79dd30e}
+      \strng{fullhashraw}{b20b3c8831b85472f5c5b7a2f79dd30e}
+      \strng{bibnamehash}{b20b3c8831b85472f5c5b7a2f79dd30e}
+      \strng{authorbibnamehash}{b20b3c8831b85472f5c5b7a2f79dd30e}
+      \strng{authornamehash}{f321182af8666f6f820218c0451c586e}
+      \strng{authorfullhash}{b20b3c8831b85472f5c5b7a2f79dd30e}
+      \strng{authorfullhashraw}{b20b3c8831b85472f5c5b7a2f79dd30e}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE/ACM Transactions on Audio, Speech, and Language Processing}
+      \field{title}{Robust sound source tracking using {SRP-PHAT} and 3D convolutional neural networks}
+      \field{volume}{29}
+      \field{year}{2021}
+      \field{pages}{300\bibrangedash 311}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1109/TASLP.2020.3040031
+      \endverb
+    \endentry
+    \entry{diazguerra2023ico}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=81079a639690ac897e2373f52b666793}{%
+           family={Diaz-Guerra},
+           familyi={D\bibinithyphendelim G\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod}}}%
+        {{hash=6ca4e9d303feb641f8307910152b9843}{%
+           family={Miguel},
+           familyi={M\bibinitperiod},
+           given={Antonio},
+           giveni={A\bibinitperiod}}}%
+        {{hash=63ece04b00e6d1c0616d8d72f66d63f5}{%
+           family={Beltran},
+           familyi={B\bibinitperiod},
+           given={José\bibnamedelima R.},
+           giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+      }
+      \strng{namehash}{f321182af8666f6f820218c0451c586e}
+      \strng{fullhash}{b20b3c8831b85472f5c5b7a2f79dd30e}
+      \strng{fullhashraw}{b20b3c8831b85472f5c5b7a2f79dd30e}
+      \strng{bibnamehash}{b20b3c8831b85472f5c5b7a2f79dd30e}
+      \strng{authorbibnamehash}{b20b3c8831b85472f5c5b7a2f79dd30e}
+      \strng{authornamehash}{f321182af8666f6f820218c0451c586e}
+      \strng{authorfullhash}{b20b3c8831b85472f5c5b7a2f79dd30e}
+      \strng{authorfullhashraw}{b20b3c8831b85472f5c5b7a2f79dd30e}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE/ACM Transactions on Audio, Speech, and Language Processing}
+      \field{title}{Direction of arrival estimation of sound sources using icosahedral {CNNs}}
+      \field{volume}{31}
+      \field{year}{2023}
+      \field{pages}{313\bibrangedash 321}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1109/TASLP.2022.3224282
+      \endverb
+    \endentry
+    \entry{yin2023}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=0d3a90be6980e4da6ea04e03c78db575}{%
+           family={Yin},
+           familyi={Y\bibinitperiod},
+           given={Jun},
+           giveni={J\bibinitperiod}}}%
+        {{hash=dd1dfd5f70e30002ca40e8291743c16e}{%
+           family={Verhelst},
+           familyi={V\bibinitperiod},
+           given={Marian},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{c5491dd88a3e30bedc1c74451f19f1b7}
+      \strng{fullhash}{c5491dd88a3e30bedc1c74451f19f1b7}
+      \strng{fullhashraw}{c5491dd88a3e30bedc1c74451f19f1b7}
+      \strng{bibnamehash}{c5491dd88a3e30bedc1c74451f19f1b7}
+      \strng{authorbibnamehash}{c5491dd88a3e30bedc1c74451f19f1b7}
+      \strng{authornamehash}{c5491dd88a3e30bedc1c74451f19f1b7}
+      \strng{authorfullhash}{c5491dd88a3e30bedc1c74451f19f1b7}
+      \strng{authorfullhashraw}{c5491dd88a3e30bedc1c74451f19f1b7}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{55}
+      \field{journaltitle}{ACM Transactions on Embedded Computing Systems}
+      \field{number}{3}
+      \field{title}{{CNN}-based robust sound source localization with {SRP-PHAT} for the extreme edge}
+      \field{volume}{22}
+      \field{year}{2023}
+      \field{pages}{1\bibrangedash 27}
+      \range{pages}{27}
+      \verb{doi}
+      \verb 10.1145/3586996
+      \endverb
+    \endentry
+    \entry{shaybet2025}{misc}{}{}
+      \name{author}{3}{}{%
+        {{hash=4aaa5e2d53e9969f704ea13391981119}{%
+           family={Shaybet},
+           familyi={S\bibinitperiod},
+           given={Bar},
+           giveni={B\bibinitperiod}}}%
+        {{hash=32e926c93cb8967cc5e73b1fb3327daf}{%
+           family={Tourbabin},
+           familyi={T\bibinitperiod},
+           given={Vladimir},
+           giveni={V\bibinitperiod}}}%
+        {{hash=429546e2518e26250c532e161697b079}{%
+           family={Rafaely},
+           familyi={R\bibinitperiod},
+           given={Boaz},
+           giveni={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{2ccc90f763e261fa762214549fad5d90}
+      \strng{fullhash}{82e9b8cfa02989cb44c1b31f0d6182aa}
+      \strng{fullhashraw}{82e9b8cfa02989cb44c1b31f0d6182aa}
+      \strng{bibnamehash}{82e9b8cfa02989cb44c1b31f0d6182aa}
+      \strng{authorbibnamehash}{82e9b8cfa02989cb44c1b31f0d6182aa}
+      \strng{authornamehash}{2ccc90f763e261fa762214549fad5d90}
+      \strng{authorfullhash}{82e9b8cfa02989cb44c1b31f0d6182aa}
+      \strng{authorfullhashraw}{82e9b8cfa02989cb44c1b31f0d6182aa}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{arXiv preprint arXiv:2510.22682}
+      \field{note}{Preprint}
+      \field{title}{{SRP-PHAT-NET}: A reliability-driven {DNN} for reverberant speaker localization}
+      \field{year}{2025}
+      \verb{doi}
+      \verb 10.48550/arXiv.2510.22682
+      \endverb
+    \endentry
+    \entry{chakrabarty2017}{inproceedings}{}{}
+      \name{author}{2}{}{%
+        {{hash=12e65489d8ed14f67cde68a27e5a82e6}{%
+           family={Chakrabarty},
+           familyi={C\bibinitperiod},
+           given={Soumitro},
+           giveni={S\bibinitperiod}}}%
+        {{hash=931f512188e698674079e7d17ee399a7}{%
+           family={Habets},
+           familyi={H\bibinitperiod},
+           given={Emanuël\bibnamedelimb A.\bibnamedelimi P.},
+           giveni={E\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+      }
+      \strng{namehash}{969b1925a968918a3e14535308dc0a8d}
+      \strng{fullhash}{969b1925a968918a3e14535308dc0a8d}
+      \strng{fullhashraw}{969b1925a968918a3e14535308dc0a8d}
+      \strng{bibnamehash}{969b1925a968918a3e14535308dc0a8d}
+      \strng{authorbibnamehash}{969b1925a968918a3e14535308dc0a8d}
+      \strng{authornamehash}{969b1925a968918a3e14535308dc0a8d}
+      \strng{authorfullhash}{969b1925a968918a3e14535308dc0a8d}
+      \strng{authorfullhashraw}{969b1925a968918a3e14535308dc0a8d}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{2017 IEEE Workshop on Applications of Signal Processing to Audio and Acoustics (WASPAA)}
+      \field{title}{Broadband {DOA} estimation using convolutional neural networks trained with noise signals}
+      \field{year}{2017}
+      \field{pages}{136\bibrangedash 140}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1109/WASPAA.2017.8170010
+      \endverb
+    \endentry
+    \entry{wang2020}{inproceedings}{}{}
+      \name{author}{3}{}{%
+        {{hash=c8cf19241225247d6d07dbf8a516b8ed}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Hao},
+           giveni={H\bibinitperiod}}}%
+        {{hash=ee3f7d7b96add98106db907e189d6c13}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Kai},
+           giveni={K\bibinitperiod}}}%
+        {{hash=56a36a3757d48ad98c5d9f736c9f69d3}{%
+           family={Lu},
+           familyi={L\bibinitperiod},
+           given={Jing},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{1e55acd1881fcc020a2f6c1953c520d3}
+      \strng{fullhash}{6fa8aa91cfd28cc14c9336aeeda6da12}
+      \strng{fullhashraw}{6fa8aa91cfd28cc14c9336aeeda6da12}
+      \strng{bibnamehash}{6fa8aa91cfd28cc14c9336aeeda6da12}
+      \strng{authorbibnamehash}{6fa8aa91cfd28cc14c9336aeeda6da12}
+      \strng{authornamehash}{1e55acd1881fcc020a2f6c1953c520d3}
+      \strng{authorfullhash}{6fa8aa91cfd28cc14c9336aeeda6da12}
+      \strng{authorfullhashraw}{6fa8aa91cfd28cc14c9336aeeda6da12}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of Interspeech 2020}
+      \field{title}{{U-Net} based direct-path dominance test for robust direction-of-arrival estimation}
+      \field{year}{2020}
+      \field{pages}{5086\bibrangedash 5090}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.21437/Interspeech.2020-2493
+      \endverb
+    \endentry
+    \entry{grinstein2023neuralsrp}{inproceedings}{}{}
+      \name{author}{4}{}{%
+        {{hash=fe2c34b152ab984bac3de9851674cbde}{%
+           family={Grinstein},
+           familyi={G\bibinitperiod},
+           given={Eric},
+           giveni={E\bibinitperiod}}}%
+        {{hash=f7a75828cef55faa26ebd7abbba85baa}{%
+           family={Waterschoot},
+           familyi={W\bibinitperiod},
+           given={Toon},
+           giveni={T\bibinitperiod},
+           prefix={van},
+           prefixi={v\bibinitperiod}}}%
+        {{hash=6bec7b9144181b0f261fc7472bed5377}{%
+           family={Brookes},
+           familyi={B\bibinitperiod},
+           given={Mike},
+           giveni={M\bibinitperiod}}}%
+        {{hash=6c3475ece847555e2b3e28d0d739eacf}{%
+           family={Naylor},
+           familyi={N\bibinitperiod},
+           given={Patrick\bibnamedelima A.},
+           giveni={P\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \strng{namehash}{dff245e81bbc5b6b2dcb076e57b0a072}
+      \strng{fullhash}{fb33cd83c2cc9675f82807b7e4069e55}
+      \strng{fullhashraw}{fb33cd83c2cc9675f82807b7e4069e55}
+      \strng{bibnamehash}{fb33cd83c2cc9675f82807b7e4069e55}
+      \strng{authorbibnamehash}{fb33cd83c2cc9675f82807b7e4069e55}
+      \strng{authornamehash}{dff245e81bbc5b6b2dcb076e57b0a072}
+      \strng{authorfullhash}{fb33cd83c2cc9675f82807b7e4069e55}
+      \strng{authorfullhashraw}{fb33cd83c2cc9675f82807b7e4069e55}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{2023 57th Asilomar Conference on Signals, Systems, and Computers}
+      \field{title}{The {Neural-SRP} method for positional sound source localization}
+      \field{year}{2023}
+      \verb{doi}
+      \verb 10.1109/IEEECONF59524.2023.10476973
+      \endverb
+    \endentry
+    \entry{diazguerra2018srpnn}{inproceedings}{}{}
+      \name{author}{2}{}{%
+        {{hash=44f1603b74079b028c260ca2e4f8b78c}{%
+           family={Díaz-Guerra},
+           familyi={D\bibinithyphendelim G\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod}}}%
+        {{hash=4502c6657e08901b0f3d45fe27424528}{%
+           family={Beltrán},
+           familyi={B\bibinitperiod},
+           given={José\bibnamedelima R.},
+           giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+      }
+      \strng{namehash}{0c4cdb227ecac25c56191dee28f8f735}
+      \strng{fullhash}{0c4cdb227ecac25c56191dee28f8f735}
+      \strng{fullhashraw}{0c4cdb227ecac25c56191dee28f8f735}
+      \strng{bibnamehash}{0c4cdb227ecac25c56191dee28f8f735}
+      \strng{authorbibnamehash}{0c4cdb227ecac25c56191dee28f8f735}
+      \strng{authornamehash}{0c4cdb227ecac25c56191dee28f8f735}
+      \strng{authorfullhash}{0c4cdb227ecac25c56191dee28f8f735}
+      \strng{authorfullhashraw}{0c4cdb227ecac25c56191dee28f8f735}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{2018 IEEE 10th Sensor Array and Multichannel Signal Processing Workshop (SAM)}
+      \field{title}{Direction of arrival estimation with microphone arrays using {SRP-PHAT} and neural networks}
+      \field{year}{2018}
+      \field{pages}{617\bibrangedash 621}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1109/SAM.2018.8448492
+      \endverb
+    \endentry
+    \entry{grinstein2024multisource}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=fe2c34b152ab984bac3de9851674cbde}{%
+           family={Grinstein},
+           familyi={G\bibinitperiod},
+           given={Eric},
+           giveni={E\bibinitperiod}}}%
+        {{hash=3d19c057b8209623af506963b8cebd83}{%
+           family={Hicks},
+           familyi={H\bibinitperiod},
+           given={Christopher\bibnamedelima M.},
+           giveni={C\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=f7a75828cef55faa26ebd7abbba85baa}{%
+           family={Waterschoot},
+           familyi={W\bibinitperiod},
+           given={Toon},
+           giveni={T\bibinitperiod},
+           prefix={van},
+           prefixi={v\bibinitperiod}}}%
+        {{hash=6bec7b9144181b0f261fc7472bed5377}{%
+           family={Brookes},
+           familyi={B\bibinitperiod},
+           given={Mike},
+           giveni={M\bibinitperiod}}}%
+        {{hash=6c3475ece847555e2b3e28d0d739eacf}{%
+           family={Naylor},
+           familyi={N\bibinitperiod},
+           given={Patrick\bibnamedelima A.},
+           giveni={P\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \strng{namehash}{dff245e81bbc5b6b2dcb076e57b0a072}
+      \strng{fullhash}{7bd7fcc96acf757531572611afec190c}
+      \strng{fullhashraw}{7bd7fcc96acf757531572611afec190c}
+      \strng{bibnamehash}{7bd7fcc96acf757531572611afec190c}
+      \strng{authorbibnamehash}{7bd7fcc96acf757531572611afec190c}
+      \strng{authornamehash}{dff245e81bbc5b6b2dcb076e57b0a072}
+      \strng{authorfullhash}{7bd7fcc96acf757531572611afec190c}
+      \strng{authorfullhashraw}{7bd7fcc96acf757531572611afec190c}
+      \field{extraname}{3}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Open Journal of Signal Processing}
+      \field{title}{The {Neural-SRP} method for universal robust multi-source tracking}
+      \field{volume}{5}
+      \field{year}{2024}
+      \field{pages}{19\bibrangedash 28}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1109/OJSP.2023.3340057
+      \endverb
+    \endentry
+    \entry{allen1979}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=654a359350e7dccb72e5dc5aa0565756}{%
+           family={Allen},
+           familyi={A\bibinitperiod},
+           given={Jont\bibnamedelima B.},
+           giveni={J\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+        {{hash=84324d9417dd4d235f02fde643e6d3f8}{%
+           family={Berkley},
+           familyi={B\bibinitperiod},
+           given={David\bibnamedelima A.},
+           giveni={D\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \strng{namehash}{da4f86e9f34f0ae10a65949d71e20951}
+      \strng{fullhash}{da4f86e9f34f0ae10a65949d71e20951}
+      \strng{fullhashraw}{da4f86e9f34f0ae10a65949d71e20951}
+      \strng{bibnamehash}{da4f86e9f34f0ae10a65949d71e20951}
+      \strng{authorbibnamehash}{da4f86e9f34f0ae10a65949d71e20951}
+      \strng{authornamehash}{da4f86e9f34f0ae10a65949d71e20951}
+      \strng{authorfullhash}{da4f86e9f34f0ae10a65949d71e20951}
+      \strng{authorfullhashraw}{da4f86e9f34f0ae10a65949d71e20951}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Journal of the Acoustical Society of America}
+      \field{number}{4}
+      \field{title}{Image method for efficiently simulating small-room acoustics}
+      \field{volume}{65}
+      \field{year}{1979}
+      \field{pages}{943\bibrangedash 950}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1121/1.382599
+      \endverb
+    \endentry
+    \entry{schroeder1965}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=bf526663310b9f989a01b43db3e1e429}{%
+           family={Schroeder},
+           familyi={S\bibinitperiod},
+           given={Manfred\bibnamedelima R.},
+           giveni={M\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+      }
+      \strng{namehash}{bf526663310b9f989a01b43db3e1e429}
+      \strng{fullhash}{bf526663310b9f989a01b43db3e1e429}
+      \strng{fullhashraw}{bf526663310b9f989a01b43db3e1e429}
+      \strng{bibnamehash}{bf526663310b9f989a01b43db3e1e429}
+      \strng{authorbibnamehash}{bf526663310b9f989a01b43db3e1e429}
+      \strng{authornamehash}{bf526663310b9f989a01b43db3e1e429}
+      \strng{authorfullhash}{bf526663310b9f989a01b43db3e1e429}
+      \strng{authorfullhashraw}{bf526663310b9f989a01b43db3e1e429}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Journal of the Acoustical Society of America}
+      \field{number}{3}
+      \field{title}{New method of measuring reverberation time}
+      \field{volume}{37}
+      \field{year}{1965}
+      \field{pages}{409\bibrangedash 412}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1121/1.1909343
+      \endverb
+    \endentry
+    \entry{li2016dprtf}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=4c142d712e762cc45c88046b8de422c0}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Xiaofei},
+           giveni={X\bibinitperiod}}}%
+        {{hash=90d860edd4de0d85574a26aecb7d08ea}{%
+           family={Girin},
+           familyi={G\bibinitperiod},
+           given={Laurent},
+           giveni={L\bibinitperiod}}}%
+        {{hash=eefba46f15eb1fc31142defb790d8005}{%
+           family={Horaud},
+           familyi={H\bibinitperiod},
+           given={Radu},
+           giveni={R\bibinitperiod}}}%
+        {{hash=debe94dadb5324e9d14f62cafa33bb33}{%
+           family={Gannot},
+           familyi={G\bibinitperiod},
+           given={Sharon},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{9e8f446a086b03f8e853d50fd8d2cbd2}
+      \strng{fullhash}{1f07a693368cdc5b3ef85d0856f8b7d2}
+      \strng{fullhashraw}{1f07a693368cdc5b3ef85d0856f8b7d2}
+      \strng{bibnamehash}{1f07a693368cdc5b3ef85d0856f8b7d2}
+      \strng{authorbibnamehash}{1f07a693368cdc5b3ef85d0856f8b7d2}
+      \strng{authornamehash}{9e8f446a086b03f8e853d50fd8d2cbd2}
+      \strng{authorfullhash}{1f07a693368cdc5b3ef85d0856f8b7d2}
+      \strng{authorfullhashraw}{1f07a693368cdc5b3ef85d0856f8b7d2}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE/ACM Transactions on Audio, Speech, and Language Processing}
+      \field{number}{11}
+      \field{title}{Estimation of the direct-path relative transfer function for supervised sound-source localization}
+      \field{volume}{24}
+      \field{year}{2016}
+      \field{pages}{2171\bibrangedash 2186}
+      \range{pages}{16}
+      \verb{doi}
+      \verb 10.1109/TASLP.2016.2598319
+      \endverb
+    \endentry
+    \entry{nadiri2014}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=579fdad403ca77d375d2ed61c66a48f9}{%
+           family={Nadiri},
+           familyi={N\bibinitperiod},
+           given={Oren},
+           giveni={O\bibinitperiod}}}%
+        {{hash=429546e2518e26250c532e161697b079}{%
+           family={Rafaely},
+           familyi={R\bibinitperiod},
+           given={Boaz},
+           giveni={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{49fb63195c65bc4e5ad6c2d1bcbf9c51}
+      \strng{fullhash}{49fb63195c65bc4e5ad6c2d1bcbf9c51}
+      \strng{fullhashraw}{49fb63195c65bc4e5ad6c2d1bcbf9c51}
+      \strng{bibnamehash}{49fb63195c65bc4e5ad6c2d1bcbf9c51}
+      \strng{authorbibnamehash}{49fb63195c65bc4e5ad6c2d1bcbf9c51}
+      \strng{authornamehash}{49fb63195c65bc4e5ad6c2d1bcbf9c51}
+      \strng{authorfullhash}{49fb63195c65bc4e5ad6c2d1bcbf9c51}
+      \strng{authorfullhashraw}{49fb63195c65bc4e5ad6c2d1bcbf9c51}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE/ACM Transactions on Audio, Speech, and Language Processing}
+      \field{number}{10}
+      \field{title}{Localization of multiple speakers under high reverberation using a spherical microphone array and the direct-path dominance test}
+      \field{volume}{22}
+      \field{year}{2014}
+      \field{pages}{1494\bibrangedash 1505}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1109/TASLP.2014.2337846
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

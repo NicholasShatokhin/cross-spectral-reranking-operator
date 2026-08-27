@@ -1,0 +1,789 @@
+\documentclass{ieeeijc}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{csquotes}
+\usepackage[style=ieee,sorting=none,doi=true,url=false,isbn=false]{biblatex}
+\addbibresource{mybib.bib}
+\renewcommand*{\bibfont}{\footnotesize}
+\setlength{\bibitemsep}{0pt}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{balance}
+\usepackage{flushend}
+\usepackage{hyperref}
+\hypersetup{
+  pdftitle={Cross-Spectral Reranking and Compact CNN Refinement for Multi-Source DOA},
+  pdfauthor={Mykola Shatokhin and Myroslav Riabyi},
+  pdfkeywords={sound source localization, direction of arrival, SRP-PHAT, cross-spectral operator, reverberation},
+  hidelinks
+}
+\usepackage[labelsep=period]{caption}
+\captionsetup[figure]{name=Fig.}
+\usepackage{booktabs}
+\usepackage{siunitx}
+\usepackage{longtable}
+\usepackage{array}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+
+\begin{document}
+
+\history{Date of publication MMM-dd, yyyy, date of current version MMM-dd, yyyy}
+\pissn{1727-6209}
+\oissn{2312-5381}
+\doi{10.47839/ijc.XX.X.XX}
+\contact{www.computingonline.net/ computing@computingonline.net}
+
+\title{\centering {Cross-Spectral Reranking and Compact CNN Refinement for Multi-Source DOA}}
+
+\author{\centering\uppercase{Mykola Shatokhin}\authorrefmark{1},
+\uppercase{Myroslav Riabyi}\authorrefmark{1}}
+\address[1]{\centering{Faculty of Computer Science and Technologies, National University ``Kyiv Aviation Institute'', 1 Liubomyra Huzara Ave., Kyiv 03058, Ukraine (e-mail: n.shatokhin@gmail.com; m.o.ryabyy@gmail.com)}}
+
+\markboth
+{M. Shatokhin, M. Riabyi / International Journal of Computing, XX(X) 20XX, X-X}
+{M. Shatokhin, M. Riabyi / International Journal of Computing, XX(X) 20XX, X-X}
+
+\corresp{\centering{Corresponding author: Mykola Shatokhin (e-mail: n.shatokhin@gmail.com).}}
+
+\begin{abstract}
+Steered response power with phase transform (SRP-PHAT) is an interpretable baseline for acoustic direction-of-arrival estimation, but its multi-source peaks are vulnerable to additive noise and multipath. We compare two lightweight post-processors: a 305-parameter circular convolutional network that refines a one-dimensional SRP-PHAT map, and a complex cross-spectral operator that reranks candidate direction sets after profiling non-negative frequency-dependent source weights. A paired protocol uses three simultaneous sources, disjoint split seeds, validation-only threshold selection, common peak extraction, and ten repetitions. Reverberation is simulated with a full-tail image-source model and characterized by the measured 30-dB decay estimate, $T_{30}$. The results reveal operating regimes rather than a universal winner. In an anechoic signal-to-noise-ratio sweep, cross-spectral reranking improves SRP-PHAT at every tested level, with the largest paired F1 gain of 0.152 at 0 dB. In the calibrated reverberation sweep, the gain remains significant through $T_{30}=0.146$ s, is not significant at 0.174 s, and becomes significantly negative from 0.200 s onward. The geometry regularizer yields no stable gain.
+\end{abstract}
+
+\begin{keywords}
+acoustics; sound source localization; direction of arrival; SRP-PHAT; cross-spectral operator; microphone array; noise robustness; reverberation; convolutional network; reranking.
+\end{keywords}
+
+\titlepgskip=-15pt
+
+\maketitle
+
+\section{Introduction}\label{introduction}
+
+Direction-of-arrival (DOA) estimation with compact microphone arrays is
+limited by noise, finite aperture, source overlap, angular
+discretization, and multipath. GCC-PHAT and SRP-PHAT remain useful
+because they are interpretable, require no training corpus, and can be
+implemented efficiently \cite{knapp1976,dibiase2001,grinstein2024tutorial}. Their multi-source output,
+however, is usually obtained by fixed peak-picking, and
+cross-correlation peaks from stronger sources can mask weaker sources
+\cite{diazguerra2020cancellation}. This creates a natural point for a small learned or
+model-based component: rather than replacing the signal-processing front
+end, it can refine or rerank the already interpretable angular
+candidates.
+
+A valid comparison requires more than reporting a lower error from one
+selected configuration. Source counts must be controlled, the baseline
+must receive the same representation and post-processing,
+hyperparameters must be selected without looking at the test set, and
+missed sources must be represented in the metrics. These requirements
+are particularly important because a method can lower its matched-only
+angular error simply by returning fewer, easier sources.
+
+This work makes five contributions:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  a compact 305-parameter circular CNN for refining one-dimensional
+  SRP-PHAT maps, together with an explicit non-neural geometry baseline;
+\item
+  a complex cross-spectral operator that reranks
+  multi-source candidate sets after profiling non-negative spectral
+  weights;
+\item
+  an exact-source-count, validation-tuned, held-out and paired
+  evaluation protocol with missed-source-aware metrics;
+\item
+  a full-tail image-source simulator with measured $T_{30}$
+  calibration and two controlled sweeps over SNR and reverberation;
+\item
+  a quantitative regime map: operator reranking is strongest under
+  additive noise and weak reverberation, enters a transition region
+  between measured $T_{30}=0.146$ and 0.200 s for the evaluated setup,
+  and should be replaced by learned or classical alternatives after
+  direct-path model breakdown.
+\end{enumerate}
+
+The study is deliberately designed so that no method is required to win.
+Its purpose is to identify when geometric consistency, learned
+refinement, or a physical cross-spectral model is informative,
+redundant, or harmful.
+
+\section{Related Work}\label{related-work}
+
+Sound-source localization methods span several complementary families, including time-delay, energy-based, statistical, frequency-based, subspace, beamforming, neural, and hybrid approaches \cite{ryaby2025overview}. A recent systematic classification of these families emphasizes that no single formulation is uniformly preferable under noise, reverberation, multiple sources, and computational constraints, and identifies hybrid combinations of physically interpretable spatial features with adaptive learned models as a particularly promising practical direction. The present study occupies this hybrid boundary: SRP-PHAT provides an interpretable steered-response front end, while candidate maps are subsequently processed either by a lightweight learned refiner or by an explicit complex cross-spectral forward model.
+\noindent\textit{Classical baselines.}
+The generalized correlation framework of Knapp and
+Carter established the phase-transform (PHAT) weighting used for robust
+time-delay estimation \cite{knapp1976}. SRP-PHAT accumulates pairwise
+phase-transformed correlations over candidate directions and remains a
+standard localization baseline, with many extensions for multiple
+sources, computational efficiency, and adverse environments \cite{dibiase2001,grinstein2024tutorial,brandstein1997practical,cobos2011modified,nunes2014steered,salvati2018sensitivity}.
+Subspace methods such as MUSIC form another classical family \cite{schmidt1986}. In
+multi-source scenes, one source may suppress or distort peaks associated
+with another \cite{diazguerra2020cancellation}; reverberation adds further spurious maxima, so a
+fixed peak-picker can mis-localize sources.
+
+\noindent\textit{Learning on SRP-PHAT and related spatial features.}
+Deep-learning localization is surveyed by Grumiaux et al. \cite{grumiaux2022}.
+Several learned estimators retain classical spatial features rather than
+replacing them, including convolutional recurrent networks for joint
+localization and detection \cite{adavanne2018seld}, deep convolutional
+multi-speaker DOA estimators \cite{chakrabarty2019multispeaker}, CNNs
+targeting noisy and reverberant conditions \cite{salvati2018cnn}, and
+architectures exploiting temporal context \cite{bohlender2021temporal}.
+Cross3D \cite{diazguerra2021cross3d} applies a causal three-dimensional CNN to sequences of
+rectangular SRP-PHAT power maps to track a single moving source.
+Icosahedral-CNN DOA \cite{diazguerra2023ico} applies a rotation-equivariant CNN to
+spherical SRP-PHAT maps with a soft-argmax regression head and reports
+a single-source angular error below $10^{\circ}$ at $T_{60}=1.5$ s. Cross3D-Edge /
+LC-SRP-Edge \cite{yin2023} compresses Cross3D and its SRP front end for
+extreme-edge deployment. SRP-PHAT-NET \cite{shaybet2025} augments SRP-PHAT
+directional maps with an explicit reliability estimate. Complementary
+approaches learn directly from phase spectra \cite{chakrabarty2017}, identify
+direct-path-dominant time-frequency regions \cite{wang2020}, or learn an
+SRP-like map from GCC functions \cite{grinstein2023neuralsrp}. Neural regression from low-resolution SRP-PHAT maps has also been
+explored directly \cite{diazguerra2018srpnn}. More recent Neural-SRP work explicitly supports
+robust multi-source tracking across recorded and simulated scenarios
+\cite{grinstein2024multisource}.
+
+\noindent\textit{Positioning of this work.}
+Within the broader SSL taxonomy, the present method is best viewed as a hybrid architecture rather than a replacement for classical localization \cite{ryaby2025overview}.
+Existing learned SRP approaches include both
+single-source trackers or regressors and recent multi-source extensions.
+They generally learn a direct mapping from spatial features to source
+locations, whereas the present operator explicitly evaluates candidate
+sets under a complex cross-spectral forward model. We study exactly three
+simultaneous sources through common heatmap peak extraction, use a
+305-parameter circular one-dimensional refiner, and retain SRP-PHAT as a
+shared and interpretable front end. More importantly, the learned model is
+compared not only with SRP-PHAT but also with a direct non-neural
+consistency map and a full complex cross-spectral reranker. The multi-source setting is
+important because pairwise cross-correlation functions can exhibit
+source masking and cancellation \cite{diazguerra2020cancellation}. The contribution is a controlled comparison
+of three increasingly expressive forms of geometric information - scalar
+consistency, learned map refinement, and a complex forward operator -
+and a quantitative delineation of their operating regimes.
+
+\noindent\textit{Room simulation.}
+Room responses use the image method of Allen and
+Berkley \cite{allen1979}. Because a nominal absorption-derived $T_{60}$ does not
+guarantee that a finite image enumeration realizes the requested decay,
+the implementation measures a backward-integrated energy-decay curve
+using the Schroeder method \cite{schroeder1965} and records its estimated $T_{30}$
+(Section IV).
+
+\begin{table}[!t]
+\centering
+\caption{Closest SRP-map learned estimators and the present hybrid study.}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}l p{1.35cm} p{1.45cm} p{1.35cm} p{1.75cm}@{}}
+\hline
+ & \textbf{Cross3D} \cite{diazguerra2021cross3d} & \textbf{Icosa.-CNN} \cite{diazguerra2023ico} & \textbf{Cross3D-Edge} \cite{yin2023} & \textbf{This work} \\
+\hline
+\textbf{Input} & SRP-PHAT map sequence & spherical SRP-PHAT map & compressed SRP feature & 1-D SRP map + complex CSD \\
+\textbf{Backbone} & 3-D CNN (causal) & icosahedral 2-D CNN & compact CNN & 305-param CNN + profiled operator \\
+\textbf{Params} & full-size (not edge) & fewer than spherical CNNs & edge-scale & 305 (+ inference solver) \\
+\textbf{Sources} & single (tracking) & single & single & exactly 3 \\
+\textbf{Target} & reverberant tracking & rotation-equivariant DOA & extreme-edge SSL & noise and $T_{30}$ regime map \\
+\hline
+\end{tabular}
+\end{table}
+
+\section{Methods}\label{methods}
+
+\subsection{Signal and array model}\label{signal-and-array-model}
+
+The default array contains three microphones at the vertices of an
+equilateral triangle with side length 0.20 m. Signals are sampled at
+48 kHz in frames of 1024 samples. All reported tests use exactly three
+simultaneous sources, disjoint seeds, and a minimum circular source
+separation of $10^{\circ}$. The CNN reverberation sweep uses tonal
+sources at 10 dB SNR. The operator experiments use harmonic sources: the anechoic sweep varies SNR from $-10$ to 30 dB, whereas the
+calibrated $T_{30}$ sweep fixes SNR at 10 dB. These protocols are
+analyzed separately and are not pooled into a single surface.
+
+For microphone pair $p=(i,j)$, let $X_i[k]$ and $X_j[k]$ denote the
+frame DFTs. The implementation uses the positive-exponent DFT convention,
+$X_i[k]=\sum_n x_i[n]\exp(j2\pi kn/N)$. The PHAT-normalized cross
+spectrum is
+\begin{equation}
+ C_p[k]=\frac{X_i[k]X_j^{*}[k]}
+ {|X_i[k]X_j^{*}[k]|+\varepsilon}.
+ \label{eq:phat}
+\end{equation}
+Let $\mathbf b_p=\mathbf r_i-\mathbf r_j$ be the pair baseline and
+$\mathbf u(\theta_g)=[\cos\theta_g,\sin\theta_g]^{\mathsf T}$ the
+candidate source direction. Under the far-field convention used by the
+simulator, the arrival time at microphone $i$ is
+$t_i=-\mathbf r_i^{\mathsf T}\mathbf u/c$. We therefore define the steering
+compensation delay
+$\tau_p(\theta_g)=\mathbf b_p^{\mathsf T}\mathbf u(\theta_g)/c
+=-(t_i-t_j)$. With the positive-exponent DFT convention above, the SRP-PHAT
+map is
+\begin{equation}
+ S(\theta_g)=\sum_p \operatorname{Re}\!\left\{
+ \sum_k C_p[k]\exp\!\left(j2\pi f_k\tau_p(\theta_g)\right)
+ \right\},
+ \label{eq:srp}
+\end{equation}
+followed by normalization to a common scale. The anechoic SNR
+sweep uses 180 angular bins ($2^{\circ}$ per bin), while the calibrated
+$T_{30}$-boundary sweep uses 360 bins ($1^{\circ}$ per bin). All methods
+within a sweep share the same grid, candidate extraction, and matching.
+Because the two sweeps use different grids, absolute scores are not
+compared across sweeps; only paired comparisons within each sweep
+support statistical claims.
+
+\subsection{Circular CNN refiner}\label{circular-cnn-refiner}
+
+The refiner receives the normalized SRP map and applies two circular
+one-dimensional convolutional layers:
+\begin{align}
+ \mathbf H &= \operatorname{ReLU}
+ \!\left(\mathbf W_1 *_c \mathbf S+\mathbf b_1\right),\\
+ \widehat{\mathbf Y} &= \mathbf W_2 *_c \mathbf H+b_2,
+ \label{eq:cnn}
+\end{align}
+where $*_c$ denotes convolution with circular padding. The paper preset
+uses 16 hidden channels and a kernel width of 9. The parameter count is
+$16\times9+16+16\times9+1=305$. The target heatmap is a circular sum of
+Gaussian bumps centered at the true azimuths, and the base loss is mean
+squared error.
+
+At inference, both the SRP baseline and CNN output are passed to the
+same circular local-maximum detector. The relative peak threshold is
+selected on the validation split independently for each method. The
+maximum number of returned peaks equals the known experimental
+source-count limit, and the same $10^{\circ}$ minimum-separation rule is
+applied to both methods.
+
+\subsection{Geometry-consistency regularizer}\label{geometry-consistency-regularizer}
+
+For each candidate azimuth, a pairwise support profile is computed from
+the three phase-transformed microphone-pair responses. Their geometric
+mean is high only when all pairs support the same direction. Let
+$G(\theta_g)\in[0,1]$ be the normalized consistency profile. The
+optional regularizer penalizes positive refined-map mass where
+consistency is low:
+\begin{equation}
+ L_{\mathrm{geom}}=\frac{\lambda_{\mathrm{geom}}}{2}
+ \sum_g \left[1-G(\theta_g)\right]
+ \left[\max(0,\widehat Y_g)\right]^2.
+ \label{eq:geomloss}
+\end{equation}
+Its derivative with respect to refined-map bin $\widehat Y_g$ is
+\begin{equation}
+ \frac{\partial L_{\mathrm{geom}}}{\partial \widehat Y_g}=
+ \lambda_{\mathrm{geom}}\left[1-G(\theta_g)\right]
+ \max(0,\widehat Y_g).
+\end{equation}
+This is a geometry-guided, signal-model-informed regularizer; it is not
+a physics-informed neural network in the PDE-residual sense.
+
+We used the same fixed exploratory weight,
+$\lambda_{\mathrm{geom}}=0.15$, for all reverberation levels, and a
+separate model was trained for each condition. Only the peak-detection
+threshold was selected on validation.
+Because the paired results show no stable benefit of the geometry
+regularizer over the plain CNN, the regularizer is reported as a
+negative ablation rather than as the source of any positive CNN result.
+
+\subsection{Full-tail room simulation}\label{full-tail-room-simulation}
+
+The array is placed near the centre of a 6 m by 5 m by 3 m shoebox room.
+The CNN reverberation sweep uses a 2.0 m source radius,
+whereas the calibrated operator-boundary sweep uses 1.2 m; both values
+are fixed within their respective paired comparisons. For image index n
+and mirror-family flag s, the number of wall reflections on one axis is
+computed from the image construction. The pressure contribution of an
+image at distance r is weighted by the corresponding reflection
+coefficient and 1/r spreading, with absorption initialized from the
+nominal decay target.
+
+The simulator computes the complete finite RIR without truncating it to
+the 1024-sample analysis frame, folds the full response onto the analysis
+DFT frame, and applies
+
+\begin{equation}
+ Y_i[k]=\sum_{q=1}^{Q} H_{iq}[k]X_q[k]+N_i[k],
+ \label{eq:roommix}
+\end{equation}
+
+This represents a stationary periodic analysis block after the room
+field has developed and includes the complete simulated RIR tail through
+frequency-domain circular convolution. It is not a transient
+linear-convolution model of source onset; that distinction is retained
+as a limitation. To make repeated synthesis practical, RIRs are cached
+on a 720-bin source-azimuth lattice; the maximum position quantization
+is $0.25^{\circ}$, far below the primary $5^{\circ}$ evaluation tolerance.
+
+The simulator writes a diagnostic for eight source azimuths and all
+three microphones. A backward-integrated Schroeder energy-decay curve
+\cite{schroeder1965} is fitted from $-5$ to $-35$ dB. The fitted slope is
+extrapolated to a 60-dB decay time, yielding the conventional $T_{30}$
+estimate. The diagnostic also
+reports the fraction of RIR energy contained in the first 1024 samples,
+exposing accidental truncation.
+
+\subsection{Fair evaluation protocol}\label{fair-evaluation-protocol}
+
+Each repetition generates disjoint train, validation, and test datasets
+from recorded seeds. Each reported run uses 3000, 2000, and 4000
+examples, respectively, 15 CNN epochs where applicable, and ten paired
+repetitions. Threshold candidates are evaluated only on validation, and
+the selected threshold is applied once to the held-out test set.
+
+Predictions and ground truth are matched through exhaustive optimal
+one-to-one assignment on circular angular distance. The primary detection
+metric reported across the controlled sweeps is F1 with a $5^{\circ}$
+matching tolerance. Precision and recall at the same $5^{\circ}$ tolerance
+are additionally reported for the anechoic baseline comparison. Angular
+error is summarized, where tabulated, by matched MAE conditional on assigned
+detections and by FN-penalized MAE, which charges each missed source a
+$90^{\circ}$ error.
+
+Reported point estimates are means over ten paired repetitions. For paired
+method comparisons where uncertainty is shown, we use t-based 95\%
+confidence intervals on repeat-wise differences because the compared methods
+share split seeds within each repetition. Absence of a significant
+difference is not called statistical equivalence unless an explicit
+equivalence margin is tested.
+
+\subsection{Cross-spectral operator and inference-time candidate reranking}\label{cross-spectral-operator-and-inference-time-candidate-reranking}
+
+The regularizer of Section III-C uses a scalar PHAT-derived consistency
+profile. A stronger, theory-aligned alternative is to test the full
+complex cross-spectral forward model directly. This is related in spirit
+to direct-path representations that seek to isolate propagation cues
+from reverberant transfer functions \cite{li2016dprtf} and to direct-path
+dominance tests \cite{wang2020,nadiri2014}, but our method evaluates joint multi-source
+candidate sets rather than estimating a single direct-path feature. For microphone pair $p$, selected frequency bin $\ell$, and candidate
+source directions $U=\{\mathbf u_1,\ldots,\mathbf u_Q\}$, define the
+steering atom
+\begin{equation}
+ \phi_{p\ell}(\mathbf u_q)=
+ \exp\!\left[-j\frac{\omega_\ell}{c}
+ \mathbf b_p^{\mathsf T}\mathbf u_q\right].
+ \label{eq:atom}
+\end{equation}
+Under the direct-path, mutually uncorrelated-source approximation, the
+complex cross-spectral observation is modeled as
+\begin{equation}
+ y_{p\ell}=\sum_{q=1}^{Q}a_{q\ell}\phi_{p\ell}(\mathbf u_q)
+ +\varepsilon_{p\ell},\qquad a_{q\ell}\geq0,
+ \label{eq:csmodel}
+\end{equation}
+where $a_{q\ell}$ are non-negative frequency-dependent nuisance weights.
+Finite-frame source cross-terms, sensor noise, and unmodeled reflections
+are absorbed into $\varepsilon_{p\ell}$. For a fixed candidate set, the
+implementation profiles the non-negative weights by deterministic active-set
+enumeration. For every non-empty active subset $A\subseteq\{1,\ldots,Q\}$,
+it solves the ridge-stabilized least-squares problem
+\begin{equation}
+\begin{aligned}
+ \widehat{\mathbf a}_{\ell,A}(U)
+ &=\underset{\mathbf a_A}{\arg\min}\;
+ \left\|\mathbf y_\ell-\mathbf\Phi_{\ell,A}(U)\mathbf a_A\right\|_2^2\\
+ &\quad+\lambda_r\|\mathbf a_A\|_2^2,
+ \qquad \lambda_r=10^{-5}.
+\end{aligned}
+ \label{eq:nnls}
+\end{equation}
+and discards any solution containing a negative coefficient. Inactive
+coefficients are set to zero. Among all feasible active subsets, together
+with the all-zero solution, the implementation selects the coefficient vector
+with the smallest unregularized data residual
+$\|\mathbf y_\ell-\mathbf\Phi_\ell(U)\mathbf a\|_2^2$. With exactly
+three sources this enumeration is small and deterministic. Each observation
+vector is normalized by its joint three-pair norm at each frequency,
+preserving relative complex magnitudes and phases across pairs rather than
+whitening each pair independently. The profiled score is
+\begin{equation}
+ R(U)=\frac{1}{PL}\sum_{\ell=1}^{L}
+ \left\|\mathbf y_\ell-
+ \mathbf\Phi_\ell(U)\widehat{\mathbf a}_{\ell}(U)\right\|_2^2,
+ \label{eq:residual}
+\end{equation}
+where $P=3$ microphone pairs. The 24 selected frequency bins form the
+operator observation. The SRP-PHAT or CNN output supplies at most eight
+candidate peaks; all admissible three-direction subsets are evaluated,
+and the subset minimizing $R(U)$ is returned. This inference-only
+variable-projection step preserves relative complex magnitudes and
+phases across all microphone pairs.
+
+Direct-path scope. The operator intentionally models the coherent direct
+field, not an arbitrary room transfer function. Prior DP-RTF and
+direct-path-dominance methods explicitly estimate or select direct-path
+information in reverberant recordings \cite{li2016dprtf,nadiri2014}. Here, rather than
+assuming that the simple operator remains valid, the experiment
+calibrates a dense set of measured $T_{30}$ conditions and determines where
+the paired operator gain vanishes and reverses. This makes model
+mismatch an explicit experimental variable.
+
+Experimental regimes. The first sweep is anechoic and varies SNR
+over $-10$, $-5$, 0, 5, 10, 20, and 30 dB using a 180-bin grid. The second
+fixes SNR at 10 dB and uses a 360-bin grid at measured $T_{30}$ values 0,
+0.1015, 0.1463, 0.1741, 0.2004, 0.2234, and 0.2964 s. The prespecified
+comparisons are operator versus its candidate generator, operator
+versus consistency-only, and the corresponding missed-source-aware
+angular errors.
+
+\section{Simulator Validation}\label{simulator-validation}
+
+The full-tail RIR implementation was calibrated for each reported sweep.
+For the CNN reverberation sweep, nominal decays 0.30, 0.45, and 0.60 s
+produced mean measured $T_{30}$ values 0.294, 0.439, and 0.608 s. For the
+operator-boundary study, six non-zero targets from 0.100 to 0.300 s were
+realized within 2.5\% relative error (Table 2). The diagnostic CSVs
+contain the azimuth-by-microphone values used for this gate.
+
+\begin{table*}[!t]
+\centering
+\caption{Measured $T_{30}$ calibration used by the operator-boundary sweep.}
+\begin{tabular}{lccc}
+\hline
+\textbf{Target $T_{30}$ (s)} & \textbf{Measured $T_{30}$ (s)} & \textbf{Nominal room parameter (s)} & \textbf{Image order} \\
+\hline
+0.100 & 0.1015 & 0.15 & 3 \\
+0.150 & 0.1463 & 0.18 & 5 \\
+0.175 & 0.1741 & 0.20 & 4 \\
+0.200 & 0.2004 & 0.22 & 4 \\
+0.225 & 0.2234 & 0.24 & 4 \\
+0.300 & 0.2964 & 0.30 & 5 \\
+\hline
+\end{tabular}
+\end{table*}
+
+The calibration is essential because the nominal absorption parameter is
+not itself an observed decay time. The reported boundary and its
+uncertainty are therefore given against measured $T_{30}$. In the
+full-tail 0.30--0.60 s validation, only 57.7\%, 36.9\%, and 24.9\% of RIR
+energy, respectively, lies in the first 21.3 ms, confirming that an
+onset-only frame would not represent the stated reverberation.
+
+\section{DOA Results}\label{doa-results}
+
+All results below are held-out test metrics over ten paired repetitions
+with exactly three simultaneous sources. The CNN reverberation sweep
+uses a 180-bin grid at 10 dB SNR and measured full-tail decays of 0.294,
+0.439, and 0.608 s. The operator experiments are reported separately: an anechoic 180-bin SNR sweep and a 360-bin, 10 dB
+calibrated $T_{30}$-boundary sweep. Thresholds are selected on validation
+only.
+
+The central finding is a regime map rather than a universal winner:
+scalar consistency dominates clean high-SNR data, the full complex
+operator dominates noisy direct-field data, and the plain CNN becomes
+the strongest of the reported primary methods once reverberant model
+mismatch is substantial.
+
+\subsection{Anechoic: a non-neural consistency map is best, and the network is not needed}\label{anechoic-a-non-neural-consistency-map-is-best-and-the-network-is-not-needed}
+
+In the anechoic case the simplest non-neural baseline is the strongest
+by a wide margin. The three-pair geometric-consistency map, peak-picked
+directly and with no network at all, reaches F1 at $5^{\circ}$ of 0.943,
+against 0.877 for SRP-PHAT and 0.879 for the geometry-guided CNN (Table
+3). The geometry-guided CNN exceeds SRP-PHAT by only a small mean F1
+margin (about +0.002), while remaining substantially worse than the
+non-neural maps in matched localization error ($8.0^{\circ}$ versus
+$5.25^{\circ}$ for consistency-only). In clean conditions, therefore,
+the learned network is unnecessary and inferior to the direct geometric
+baseline.
+
+\begin{table*}[!t]
+\centering
+\caption{Anechoic condition, three sources, ten repetitions.}
+\begin{tabular}{lccccc}
+\hline
+Method & Precision@5\textdegree{} & Recall@5\textdegree{} & F1@5\textdegree{} & Matched MAE (\textdegree{}) & FN-pen. MAE (\textdegree{}) \\
+\hline
+consistency-only (non-neural) & 0.944 & 0.941 & \textbf{0.943} & 5.25 & 5.82 \\
+srp$\times$consistency (non-neural) & 0.952 & 0.893 & 0.922 & 4.51 & 10.10 \\
+CNN-geometry & 0.912 & 0.849 & 0.879 & 8.01 & 14.13 \\
+CNN-plain & 0.909 & 0.849 & 0.878 & 8.53 & 14.26 \\
+SRP-PHAT & 0.889 & 0.866 & 0.877 & 9.76 & 12.59 \\
+\hline
+\end{tabular}
+\end{table*}
+
+\subsection{Reverberation: the ordering inverts and the CNN becomes best}\label{reverberation-the-ordering-inverts-and-the-cnn-becomes-best}
+
+Under the stronger full-tail reverberation conditions, the ordering
+observed in the anechoic comparison inverts. The raw consistency map is misled by
+reverberant peaks and falls below SRP-PHAT (Table 4). At measured $T_{30}=0.294$ s the plain and geometry-regularized CNNs reach F1 0.325 and
+0.324, versus 0.314 for SRP-PHAT and 0.301 for consistency-only. The mean
+F1 values of both CNN variants remain slightly above SRP-PHAT at all three
+reverberant conditions reported in Table 4. The plain and geometry-guided
+variants are nearly identical: plain is marginally higher at 0.294 s, they
+round to the same F1 at 0.439 s, and geometry is marginally higher at 0.608 s.
+The observed mean improvement is therefore attributable to CNN refinement as
+a class rather than to the geometry regularizer. Absolute performance at
+0.608 s is low for every method (F1 about 0.15).
+
+\begin{table*}[!t]
+\centering
+\caption{F1 at $5^{\circ}$ versus measured $T_{30}$ (three sources, ten repetitions).}
+\begin{tabular}{lccccc}
+\hline
+Measured $T_{30}$ (s) & consistency-only & srp$\times$consistency & SRP-PHAT & CNN-plain & CNN-geometry \\
+\hline
+0.000 & \textbf{0.943} & 0.922 & 0.877 & 0.878 & 0.879 \\
+0.294 & 0.301 & 0.305 & 0.314 & \textbf{0.325} & 0.324 \\
+0.439 & 0.185 & 0.187 & 0.193 & 0.199 & 0.199 \\
+0.608 & 0.142 & 0.143 & 0.147 & 0.149 & \textbf{0.150} \\
+\hline
+\end{tabular}
+\end{table*}
+
+\subsection{Anechoic precision-recall trade-off}\label{anechoic-precision-recall-trade-off}
+
+The anechoic comparison exposes a selective-detection trade-off that is
+visible directly in Table 3. Relative to SRP-PHAT, the geometry-guided CNN
+raises precision by 0.023 but lowers recall by 0.017, while FN-penalized MAE
+worsens ($14.1^{\circ}$ versus $12.6^{\circ}$). The network therefore sharpens the
+peaks it keeps but drops more weak true sources, so the all-source error
+after penalizing misses is worse. The reverberation comparison in Table 4
+reports F1 at $5^{\circ}$ and is not decomposed into precision and recall in
+this manuscript.
+
+\subsection{Cross-spectral operator in the anechoic 10 dB condition}\label{cross-spectral-operator-in-the-anechoic-10-db-condition}
+
+A single-source implementation regression confirms the sign and
+normalization of the forward operator: the normalized residual at the
+true direction is approximately $8.76\times10^{-4}$, compared with
+$3.28\times10^{-3}$ for the best initial SRP candidate. The multi-source
+test then evaluates whether this information improves a realistic
+candidate pool rather than an oracle direction.
+
+In the anechoic 10 dB condition of the 360-bin boundary protocol,
+reranking SRP-PHAT candidates raises F1 from 0.8695 to 0.9194, a paired
+gain of 0.0499 (95\% CI [0.0469, 0.0528]), and reduces matched MAE
+from $11.13^{\circ}$ to $7.17^{\circ}$ (Table 5). CNN candidates followed by
+the same operator reach F1 0.9218. The operator and consistency-only
+baseline are statistically indistinguishable in F1 at this SNR
+(difference -0.0006, 95\% CI [-0.0034, 0.0022]), but they reach
+similar scores through different information: the operator uses the full
+complex cross-spectral fit, whereas consistency-only uses three scalar
+pair responses.
+
+\begin{table*}[!t]
+\centering
+\caption{Anechoic 10 dB condition in the 360-bin boundary protocol (three sources, ten repetitions).}
+\begin{tabular}{lccc}
+\hline
+\textbf{Method} & \textbf{F1@5\textdegree{}} & \textbf{Matched MAE (\textdegree{})} & \textbf{FN-pen. MAE (\textdegree{})} \\
+\hline
+consistency-only & 0.9200 & 6.83 & 8.04 \\
+CNN + cross-spectral operator & \textbf{0.9218} & 7.76 & 7.54 \\
+SRP + cross-spectral operator & 0.9194 & 7.17 & 7.75 \\
+SRP-PHAT & 0.8695 & 11.13 & 12.46 \\
+CNN-plain & 0.8605 & 6.53 & 18.16 \\
+SRP$\times$consistency & 0.8895 & 4.61 & 15.05 \\
+\hline
+\end{tabular}
+\end{table*}
+
+\subsection{Anechoic SNR sweep: the operator peaks at moderate noise}\label{anechoic-snr-sweep-the-operator-peaks-at-moderate-noise}
+
+The full ten-repetition SNR sweep confirms a pronounced, non-monotonic
+operator advantage (Table 6 and Fig. 1). SRP-based reranking improves
+F1 over SRP-PHAT at every tested SNR from $-10$ to 30 dB. The maximum
+paired gain occurs at 0 dB: +0.1519, 95\% CI [0.1502, 0.1536]. The
+gains are +0.1037 at -5 dB and +0.1202 at 5 dB, remain +0.0483 at 10 dB,
+and narrow to +0.0152 and +0.0116 at 20 and 30 dB. Candidate generation
+also changes with noise: CNN + operator is best at $-10$ and $-5$ dB, SRP +
+operator is best at 0 and 5 dB, while consistency-only becomes best at
+10--30 dB. At 10 dB, operator and consistency-only are statistically
+indistinguishable; at 20--30 dB, consistency-only is significantly
+better. The full complex model is therefore most valuable when additive
+noise creates accidental SRP peaks but the direct-path forward model
+remains valid.
+
+\begin{table*}[!t]
+\centering
+\caption{Anechoic SNR sweep: F1@5\textdegree{} and paired SRP-operator difference over ten repetitions.}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccccc}
+\hline
+\textbf{SNR} & \textbf{SRP} & \textbf{SRP+Op} & \textbf{CNN} & \textbf{CNN+Op} & \textbf{Consistency} & \textbf{$\Delta$ Op-SRP [95\% CI]} \\
+\hline
+-10 & 0.1632 & 0.2127 & 0.1910 & \textbf{0.2209} & 0.1604 & +0.0495 [+0.0474, +0.0516] \\
+-5 & 0.2420 & 0.3458 & 0.2899 & \textbf{0.3558} & 0.2379 & +0.1037 [+0.1013, +0.1062] \\
+0 & 0.4094 & \textbf{0.5612} & 0.4580 & 0.5541 & 0.4015 & +0.1519 [+0.1502, +0.1536] \\
+5 & 0.6911 & \textbf{0.8112} & 0.7106 & 0.7856 & 0.7016 & +0.1202 [+0.1165, +0.1238] \\
+10 & 0.8686 & 0.9169 & 0.8689 & 0.8978 & \textbf{0.9181} & +0.0483 [+0.0451, +0.0516] \\
+20 & 0.9302 & 0.9454 & 0.9336 & 0.9315 & \textbf{0.9859} & +0.0152 [+0.0132, +0.0171] \\
+30 & 0.9365 & 0.9481 & 0.9406 & 0.9343 & \textbf{0.9899} & +0.0116 [+0.0096, +0.0135] \\
+\hline
+\end{tabular}
+\end{table*}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{snr_sweep.png}
+\caption{Anechoic SNR sweep. Cross-spectral reranking is most valuable at low-to-moderate SNR, while consistency-only dominates at high SNR.}
+\end{figure}
+
+\subsection{Calibrated reverberation boundary of the direct-path operator}\label{calibrated-reverberation-boundary-of-the-direct-path-operator}
+
+The dense measured-$T_{30}$ sweep identifies a model-validity
+transition (Table 7 and Fig. 2). SRP-based operator reranking
+significantly improves F1 at $T_{30}=0$, 0.1015, and 0.1463 s, with paired
+gains of +0.0499, +0.0607, and +0.0213. At $T_{30}=0.1741$ s the difference is not statistically significant
+($-0.0041$; 95\% CI $[-0.0085,0.0003]$). From $T_{30}=0.2004$ s onward, reranking is significantly harmful: -0.0217 at
+0.2004 s, -0.0316 at 0.2234 s, and -0.0380 at 0.2964 s. CNN + operator
+follows the same transition, while the plain CNN becomes the strongest
+of the reported primary methods from approximately 0.20 s onward.
+
+These results place the transition region for this benchmark at
+approximately $T_{30}=0.15$--$0.20$ s, with a practical crossover near
+0.17 s. This is not a universal acoustic constant: it depends on array
+geometry, source class, SNR, room structure, and the candidate
+generator. It is nevertheless a reproducible boundary for the stated
+setup. The sign reversal supports a structural interpretation: after
+coherent early reflections become strong enough, incorrect direction
+sets can explain the incomplete direct-path model better than the true
+direct directions.
+
+\begin{table*}[!t]
+\centering
+\caption{Calibrated $T_{30}$-boundary sweep at 10 dB SNR (three sources, ten repetitions).}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccccc}
+\hline
+\textbf{Measured $T_{30}$} & \textbf{SRP} & \textbf{SRP+Op} & \textbf{CNN} & \textbf{CNN+Op} & \textbf{Consistency} & \textbf{$\Delta$ Op-SRP [95\% CI]} \\
+\hline
+0.0000 & 0.8695 & 0.9194 & 0.8605 & \textbf{0.9218} & 0.9200 & +0.0499 [+0.0469, +0.0528] \\
+0.1015 & 0.7420 & 0.8026 & 0.7396 & \textbf{0.8072} & 0.7757 & +0.0607 [+0.0564, +0.0649] \\
+0.1463 & 0.6899 & 0.7111 & 0.6904 & \textbf{0.7192} & 0.7066 & +0.0213 [+0.0168, +0.0257] \\
+0.1741 & 0.6514 & 0.6473 & 0.6554 & 0.6575 & \textbf{0.6587} & -0.0041 [-0.0085, +0.0003] \\
+0.2004 & 0.6115 & 0.5898 & \textbf{0.6198} & 0.6002 & 0.6116 & -0.0217 [-0.0261, -0.0174] \\
+0.2234 & 0.5721 & 0.5406 & \textbf{0.5849} & 0.5492 & 0.5681 & -0.0316 [-0.0346, -0.0285] \\
+0.2964 & 0.4682 & 0.4301 & \textbf{0.4904} & 0.4381 & 0.4582 & -0.0380 [-0.0416, -0.0344] \\
+\hline
+\end{tabular}
+\end{table*}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{t30_boundary.png}
+\caption{Calibrated $T_{30}$-boundary sweep. The shaded band marks the observed transition region in which the direct-path operator loses its advantage.}
+\end{figure}
+
+The SNR and $T_{30}$ sweeps use 180- and 360-bin grids, respectively.
+Consequently, their absolute F1 values are not combined into a single
+two-dimensional surface; the supported claims are the paired method
+differences within each independently controlled sweep.
+
+\section{Discussion}\label{discussion}
+
+The experiments separate three kinds of information and three
+corresponding operating regimes. First, scalar pairwise consistency is
+sufficient - and ultimately best - when the field is clean and high-SNR.
+Second, under additive noise the full complex cross-spectral operator
+provides a large advantage because phase and relative magnitude
+agreement across all microphone pairs reject candidate combinations that
+happen to form SRP maxima. Its gain peaks near 0 dB, rather than in the
+easiest condition. Third, reverberation is not merely additional noise:
+coherent image-source components change the forward model, consistent
+with the image-source interpretation of room reflections and the known
+difficulty of recovering direct-path cues in reverberant multi-source
+scenes \cite{allen1979,li2016dprtf,nadiri2014}. The calibrated sweep shows a sign-changing
+transition near $T_{30}=0.17$ s. Beyond approximately 0.20 s, minimizing a
+direct-path residual systematically favors direction sets that explain
+reflected energy, so operator reranking becomes harmful and the plain CNN outperforms the
+operator-reranked variants in the reported benchmark. Finally, the optional geometry regularizer
+does not improve the plain CNN, indicating either that useful geometric
+structure is already encoded in the SRP map or that the scalar penalty
+is too compressed to add information.
+
+The study remains synthetic and deliberately narrow. It uses one
+three-microphone array, one shoebox room family, exactly three sources,
+matched train/test conditions, and stationary frames. The CNN
+reverberation sweep uses tonal signals, whereas the operator sweeps use
+harmonic signals; these protocols support only within-sweep paired
+conclusions. The inferred $T_{30}$ transition is therefore
+benchmark-specific, not universal. The SNR and $T_{30}$ sweeps also use
+different angular grids and must be interpreted separately. Measured
+rooms, broadband speech and drone signals, diffuse and directional
+noise, microphone mismatch, synchronization error, moving sources, and
+unknown source count remain necessary tests. A room-aware extension
+would need explicit early-reflection or convolutive transfer-function
+nuisance components, as motivated by direct-path transfer-function
+approaches \cite{li2016dprtf}, rather than a direct-path operator forced to
+explain the complete field. The stationary circular-convolution
+simulator likewise does not reproduce transient source onsets or
+time-varying RIRs.
+
+\section{Conclusion}\label{conclusion}
+
+We presented a controlled multi-source DOA study combining a compact
+SRP-PHAT CNN refiner, direct non-neural consistency baselines, and a
+theory-aligned complex cross-spectral candidate reranker. The reported
+results do not support a universal winner. In clean high-SNR conditions,
+consistency-only is strongest and the CNN geometry regularizer provides
+no stable advantage over a plain CNN. Under additive noise, however, the
+cross-spectral operator is decisively useful: its paired F1 gain over
+SRP-PHAT peaks at +0.1519 at 0 dB and remains significant throughout the
+tested $-10$ to 30 dB range. The best-performing candidate generator differed across SNR regimes in
+this benchmark, with CNN candidates best at the lowest SNRs and SRP
+candidates best at moderate SNRs; this motivates future validation-based
+adaptive selection.
+
+The calibrated reverberation sweep establishes the complementary
+limitation. Operator reranking remains beneficial through measured $T_{30}=0.146$ s, has no significant advantage near 0.174 s, and becomes significantly harmful from
+0.200 s onward. Thus additive noise and coherent reverberation cannot be
+treated as the same perturbation: the former preserves the direct-path
+operator and exposes its denoising value, whereas the latter creates
+structural model mismatch. For the evaluated array, room, source class, source count, SNR, and
+candidate grids, the practical policy is to use cross-spectral reranking
+when the direct field dominates, consistency-only in clean high-SNR
+scenes, and learned SRP refinement after the direct-path model breaks
+down. The next theoretical
+step is an operator that explicitly profiles early image sources or a
+convolutive room-transfer nuisance model.
+
+\section{Data and Code Availability}\label{data-and-code-availability}
+
+The implementation, experiment scripts, synchronized manuscript sources,
+and results are available at
+\url{https://github.com/NicholasShatokhin/cross-spectral-reranking-operator}.
+The repository includes raw repeat-wise CSVs, seed manifests, measured-$T_{30}$
+diagnostics, and regenerable paired statistical summaries for both operator
+sweeps. It also includes the reproducibility script, calibrated RIR diagnostics,
+and paper-level summary tables for the auxiliary CNN reverberation comparison.
+
+\section*{Author Contributions}
+M. Shatokhin: conceptualization, methodology, software, experiments, writing --- original draft. M. Riabyi: supervision, methodology, validation, writing --- review and editing. Both authors read and approved the final manuscript.
+
+\section*{Funding}
+This research received no specific grant from any funding agency in the public, commercial, or not-for-profit sectors.
+
+\section*{Conflicts of Interest}
+The authors declare no conflict of interest.
+
+\printbibliography
+
+\begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{shatokhin.jpg}}]{Mykola Shatokhin}
+is a PhD student at the Faculty of Computer Science and Technologies, National University ``Kyiv Aviation Institute'', Kyiv, Ukraine. His research interests include acoustic signal processing, sound source localization, direction-of-arrival estimation, and applied machine learning for microphone-array systems.
+\end{IEEEbiography}
+
+\begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{ryabyy.jpg}}]{Myroslav Riabyi}
+\hspace{0.25em} PhD (Information Technology), Associate Professor, a Head of Research and Production Centre “Aeronautica” of the National University “Kyiv Aviation Institute”, Ukraine. Areas of scientific interests: artificial intelligence methods and algorithms, adaptive and automatic control, processing of signals, processes, images and video. E-mail: \href{mailto:m.o.ryabyy@gmail.com}{m.o.ryabyy@gmail.com}. ORCID: \href{https://orcid.org/0000-0002-9651-9135}{0000-0002-9651-9135}.
+\end{IEEEbiography}
+
+\flushend
+\EOD
+\end{document}

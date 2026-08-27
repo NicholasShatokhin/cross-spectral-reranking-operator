@@ -1,0 +1,20 @@
+build/
+cmake-build-*/
+*.exe
+*.o
+*.obj
+*.out
+__pycache__/
+*.pyc
+# LaTeX transient build files (the committed .bbl is intentionally retained).
+paper/*.aux
+paper/*.bcf
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.run.xml
+paper/*.synctex.gz
+# Preserve paper result datasets; ignore only scratch/reproduced local runs.
+results/**/tmp/
+results/**/scratch/
+results/cnn_reverberation_companion/reproduced/

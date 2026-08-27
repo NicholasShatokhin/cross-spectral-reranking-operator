@@ -1,0 +1,351 @@
+condition_tag,snr_db,comparison,target,reference,metric,repeats,mean_difference,ci95_low,ci95_high,significant
+snr_-10,-10,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,f1_5,10,-0.002442515469400003,-0.004156328080097333,-0.0007287028587026729,True
+snr_-10,-10,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,frontend_ms_per_sample,0,,,,False
+snr_-10,-10,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,matched_mae_deg,10,0.1777793388500001,0.006222502439666405,0.3493361752603338,True
+snr_-10,-10,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,mean_predictions,10,-0.002450000000000019,-0.008479944358778867,0.0035799443587788285,False
+snr_-10,-10,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,pmae5_deg,10,0.2198153632499981,0.06924985602481595,0.3703808704751802,True
+snr_-10,-10,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,post_ms_per_sample,0,,,,False
+snr_-10,-10,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,precision_5,10,-0.002376339789000001,-0.004105861988790727,-0.0006468175892092756,True
+snr_-10,-10,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,recall_5,10,-0.0025083333334999956,-0.004222420910583294,-0.0007942457564166974,True
+snr_-10,-10,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,source_count_mae,10,0.0024499999999999995,-0.0035799443587788264,0.008479944358778826,False
+snr_-10,-10,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,total_ms_per_sample,0,,,,False
+snr_-10,-10,consistency gain over SRP,consistency_only,srp_phat_fair,f1_5,10,-0.002853993699100002,-0.004665637788409253,-0.0010423496097907502,True
+snr_-10,-10,consistency gain over SRP,consistency_only,srp_phat_fair,frontend_ms_per_sample,0,,,,False
+snr_-10,-10,consistency gain over SRP,consistency_only,srp_phat_fair,matched_mae_deg,10,0.1925315167000008,0.007336832956842565,0.377726200443159,True
+snr_-10,-10,consistency gain over SRP,consistency_only,srp_phat_fair,mean_predictions,10,-0.0008000000000000451,-0.006616965587234706,0.005016965587234615,False
+snr_-10,-10,consistency gain over SRP,consistency_only,srp_phat_fair,pmae5_deg,10,0.25201589780999856,0.09438411096037058,0.40964768465962653,True
+snr_-10,-10,consistency gain over SRP,consistency_only,srp_phat_fair,post_ms_per_sample,0,,,,False
+snr_-10,-10,consistency gain over SRP,consistency_only,srp_phat_fair,precision_5,10,-0.002832880422600001,-0.004681030857801305,-0.0009847299873986964,True
+snr_-10,-10,consistency gain over SRP,consistency_only,srp_phat_fair,recall_5,10,-0.0028750000000999946,-0.004663447461387081,-0.001086552538812908,True
+snr_-10,-10,consistency gain over SRP,consistency_only,srp_phat_fair,source_count_mae,10,0.0007999999999999995,-0.005016965587234615,0.006616965587234614,False
+snr_-10,-10,consistency gain over SRP,consistency_only,srp_phat_fair,total_ms_per_sample,0,,,,False
+snr_-10,-10,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,f1_5,10,0.029904888015200005,0.027048395282069565,0.032761380748330446,True
+snr_-10,-10,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,frontend_ms_per_sample,0,,,,False
+snr_-10,-10,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,matched_mae_deg,10,-2.48961893382,-2.87420330493963,-2.10503456270037,True
+snr_-10,-10,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,mean_predictions,10,0.020625000000000025,0.006193648307496883,0.035056351692503165,True
+snr_-10,-10,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,pmae5_deg,10,-2.6803403140900004,-2.9133119564396295,-2.4473686717403713,True
+snr_-10,-10,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,post_ms_per_sample,10,1.85787438955,1.641219801140541,2.074528977959459,True
+snr_-10,-10,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,precision_5,10,0.029234430617399998,0.026110534336200007,0.03235832689859999,True
+snr_-10,-10,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,recall_5,10,0.030566666666699993,0.027913933182615345,0.033219400150784645,True
+snr_-10,-10,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,source_count_mae,10,-0.020625,-0.03505635169250311,-0.00619364830749689,True
+snr_-10,-10,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,total_ms_per_sample,0,,,,False
+snr_-10,-10,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,f1_5,10,0.0494930809069,0.04740459568036382,0.05158156613343618,True
+snr_-10,-10,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,frontend_ms_per_sample,0,,,,False
+snr_-10,-10,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,matched_mae_deg,10,-3.8390018024599994,-4.2400591169794595,-3.437944487940539,True
+snr_-10,-10,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,mean_predictions,10,0.0036499999999999753,7.003751791614336e-05,0.007229962482083807,True
+snr_-10,-10,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,pmae5_deg,10,-4.351687577400002,-4.536662292243958,-4.166712862556046,True
+snr_-10,-10,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,post_ms_per_sample,10,2.36992812465,2.1816141702936536,2.5582420790063463,True
+snr_-10,-10,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,precision_5,10,0.04939417224249999,0.0473303404369912,0.051458004048008786,True
+snr_-10,-10,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,recall_5,10,0.0495916666665,0.04747459567139647,0.051708737661603534,True
+snr_-10,-10,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,source_count_mae,10,-0.0036499999999999996,-0.0072299624820838316,-7.003751791616764e-05,True
+snr_-10,-10,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,total_ms_per_sample,0,,,,False
+snr_-10,-10,operator vs consistency,srp_cross_spectral_rerank,consistency_only,f1_5,10,0.052347074606,0.04891254653077156,0.05578160268122844,True
+snr_-10,-10,operator vs consistency,srp_cross_spectral_rerank,consistency_only,frontend_ms_per_sample,0,,,,False
+snr_-10,-10,operator vs consistency,srp_cross_spectral_rerank,consistency_only,matched_mae_deg,10,-4.03153331916,-4.321776060697161,-3.74129057762284,True
+snr_-10,-10,operator vs consistency,srp_cross_spectral_rerank,consistency_only,mean_predictions,10,0.004450000000000021,0.00047259701843454203,0.0084274029815655,True
+snr_-10,-10,operator vs consistency,srp_cross_spectral_rerank,consistency_only,pmae5_deg,10,-4.60370347521,-4.902275052236318,-4.3051318981836815,True
+snr_-10,-10,operator vs consistency,srp_cross_spectral_rerank,consistency_only,post_ms_per_sample,0,,,,False
+snr_-10,-10,operator vs consistency,srp_cross_spectral_rerank,consistency_only,precision_5,10,0.05222705266509999,0.04875584316954352,0.055698262160656466,True
+snr_-10,-10,operator vs consistency,srp_cross_spectral_rerank,consistency_only,recall_5,10,0.05246666666659999,0.04906562010977994,0.055867713223420046,True
+snr_-10,-10,operator vs consistency,srp_cross_spectral_rerank,consistency_only,source_count_mae,10,-0.004450000000000001,-0.008427402981565503,-0.0004725970184344978,True
+snr_-10,-10,operator vs consistency,srp_cross_spectral_rerank,consistency_only,total_ms_per_sample,0,,,,False
+snr_-5,-5,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,f1_5,10,-0.0020953247054999987,-0.0031782298860490677,-0.0010124195249509294,True
+snr_-5,-5,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,frontend_ms_per_sample,0,,,,False
+snr_-5,-5,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,matched_mae_deg,10,0.027265164280000677,-0.22809872810916867,0.28262905666917004,False
+snr_-5,-5,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,mean_predictions,10,-0.00869999999999993,-0.01963499463624831,0.0022349946362484503,False
+snr_-5,-5,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,pmae5_deg,10,0.2183319271399995,0.11591570876769142,0.32074814551230757,True
+snr_-5,-5,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,post_ms_per_sample,0,,,,False
+snr_-5,-5,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,precision_5,10,-0.001744886584000005,-0.002923964393306641,-0.000565808774693369,True
+snr_-5,-5,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,recall_5,10,-0.002441666666599998,-0.003597624167365761,-0.0012857091658342358,True
+snr_-5,-5,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,source_count_mae,10,0.008700000000000001,-0.00223499463624836,0.019634994636248362,False
+snr_-5,-5,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,total_ms_per_sample,0,,,,False
+snr_-5,-5,consistency gain over SRP,consistency_only,srp_phat_fair,f1_5,10,-0.004098716520799997,-0.005399523300735526,-0.002797909740864469,True
+snr_-5,-5,consistency gain over SRP,consistency_only,srp_phat_fair,frontend_ms_per_sample,0,,,,False
+snr_-5,-5,consistency gain over SRP,consistency_only,srp_phat_fair,matched_mae_deg,10,0.09924663940000045,-0.15010824218142085,0.3486015209814217,False
+snr_-5,-5,consistency gain over SRP,consistency_only,srp_phat_fair,mean_predictions,10,-0.008774999999999977,-0.022195345212569752,0.004645345212569799,False
+snr_-5,-5,consistency gain over SRP,consistency_only,srp_phat_fair,pmae5_deg,10,0.39474239939999906,0.2713422273446143,0.5181425714553839,True
+snr_-5,-5,consistency gain over SRP,consistency_only,srp_phat_fair,post_ms_per_sample,0,,,,False
+snr_-5,-5,consistency gain over SRP,consistency_only,srp_phat_fair,precision_5,10,-0.0037501808992000006,-0.005162977237151365,-0.0023373845612486358,True
+snr_-5,-5,consistency gain over SRP,consistency_only,srp_phat_fair,recall_5,10,-0.0044416666665,-0.0058377529111719485,-0.0030455804218280503,True
+snr_-5,-5,consistency gain over SRP,consistency_only,srp_phat_fair,source_count_mae,10,0.008775,-0.004645345212569747,0.022195345212569745,False
+snr_-5,-5,consistency gain over SRP,consistency_only,srp_phat_fair,total_ms_per_sample,0,,,,False
+snr_-5,-5,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,f1_5,10,0.06587516768320001,0.06243587466059071,0.06931446070580931,True
+snr_-5,-5,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,frontend_ms_per_sample,0,,,,False
+snr_-5,-5,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,matched_mae_deg,10,-3.7368418614300003,-4.14266274294639,-3.331020979913611,True
+snr_-5,-5,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,mean_predictions,10,0.028549999999999985,0.013262575765649615,0.04383742423435036,True
+snr_-5,-5,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,pmae5_deg,10,-5.919685593479997,-6.235443825474548,-5.603927361485446,True
+snr_-5,-5,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,post_ms_per_sample,10,2.0413108574499996,1.9737343176469124,2.108887397253087,True
+snr_-5,-5,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,precision_5,10,0.0644803327582,0.06103314362639886,0.06792752189000115,True
+snr_-5,-5,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,recall_5,10,0.0672500000001,0.06366021254452328,0.0708397874556767,True
+snr_-5,-5,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,source_count_mae,10,-0.02855,-0.04383742423435041,-0.013262575765649591,True
+snr_-5,-5,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,total_ms_per_sample,0,,,,False
+snr_-5,-5,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,f1_5,10,0.1037310442546,0.10127716458749039,0.10618492392170961,True
+snr_-5,-5,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,frontend_ms_per_sample,0,,,,False
+snr_-5,-5,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,matched_mae_deg,10,-6.061773328749999,-6.317442231009277,-5.806104426490721,True
+snr_-5,-5,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,mean_predictions,10,0.0029500000000000524,-0.0006434374244835678,0.006543437424483673,False
+snr_-5,-5,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,pmae5_deg,10,-9.14185975272,-9.35864741934022,-8.92507208609978,True
+snr_-5,-5,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,post_ms_per_sample,10,2.244910762925,2.2143950898196616,2.2754264360303385,True
+snr_-5,-5,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,precision_5,10,0.10361166310230001,0.10113875030982553,0.10608457589477449,True
+snr_-5,-5,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,recall_5,10,0.10385000000020002,0.10140646172427409,0.10629353827612595,True
+snr_-5,-5,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,source_count_mae,10,-0.0029500000000000004,-0.006543437424483606,0.0006434374244836056,False
+snr_-5,-5,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,total_ms_per_sample,0,,,,False
+snr_-5,-5,operator vs consistency,srp_cross_spectral_rerank,consistency_only,f1_5,10,0.1078297607754,0.10557092940334906,0.11008859214745095,True
+snr_-5,-5,operator vs consistency,srp_cross_spectral_rerank,consistency_only,frontend_ms_per_sample,0,,,,False
+snr_-5,-5,operator vs consistency,srp_cross_spectral_rerank,consistency_only,matched_mae_deg,10,-6.16101996815,-6.46679094222544,-5.855248994074559,True
+snr_-5,-5,operator vs consistency,srp_cross_spectral_rerank,consistency_only,mean_predictions,10,0.01172500000000003,-0.001648924781265472,0.025098924781265533,False
+snr_-5,-5,operator vs consistency,srp_cross_spectral_rerank,consistency_only,pmae5_deg,10,-9.53660215212,-9.750280216632554,-9.322924087607447,True
+snr_-5,-5,operator vs consistency,srp_cross_spectral_rerank,consistency_only,post_ms_per_sample,0,,,,False
+snr_-5,-5,operator vs consistency,srp_cross_spectral_rerank,consistency_only,precision_5,10,0.10736184400149999,0.10512335281043708,0.1096003351925629,True
+snr_-5,-5,operator vs consistency,srp_cross_spectral_rerank,consistency_only,recall_5,10,0.10829166666670002,0.10589553905502071,0.11068779427837934,True
+snr_-5,-5,operator vs consistency,srp_cross_spectral_rerank,consistency_only,source_count_mae,10,-0.011725000000000001,-0.025098924781265474,0.001648924781265472,False
+snr_-5,-5,operator vs consistency,srp_cross_spectral_rerank,consistency_only,total_ms_per_sample,0,,,,False
+snr_0,0,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,f1_5,10,-0.004482220772500006,-0.0068776398628751685,-0.0020868016821248433,True
+snr_0,0,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,frontend_ms_per_sample,0,,,,False
+snr_0,0,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,matched_mae_deg,10,-0.22914417348999977,-0.4975298092504441,0.03924146227044456,False
+snr_0,0,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,mean_predictions,10,-0.028525000000000002,-0.05643378304367136,-0.000616216956328644,True
+snr_0,0,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,pmae5_deg,10,0.5736417988599996,0.29881603607985213,0.8484675616401469,True
+snr_0,0,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,post_ms_per_sample,0,,,,False
+snr_0,0,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,precision_5,10,-0.002489495886100007,-0.00554463972343997,0.0005656479512399551,False
+snr_0,0,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,recall_5,10,-0.006399999999899986,-0.009523709987301242,-0.0032762900124987293,True
+snr_0,0,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,source_count_mae,10,0.028525000000000002,0.000616216956328651,0.05643378304367135,True
+snr_0,0,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,total_ms_per_sample,0,,,,False
+snr_0,0,consistency gain over SRP,consistency_only,srp_phat_fair,f1_5,10,-0.007825013246600005,-0.010461313379623884,-0.005188713113576125,True
+snr_0,0,consistency gain over SRP,consistency_only,srp_phat_fair,frontend_ms_per_sample,0,,,,False
+snr_0,0,consistency gain over SRP,consistency_only,srp_phat_fair,matched_mae_deg,10,-0.06630791321999965,-0.31118742025486934,0.17857159381487003,False
+snr_0,0,consistency gain over SRP,consistency_only,srp_phat_fair,mean_predictions,10,-0.019625000000000004,-0.03789429237173187,-0.0013557076282681366,True
+snr_0,0,consistency gain over SRP,consistency_only,srp_phat_fair,pmae5_deg,10,0.8174917324200003,0.567633181435454,1.0673502834045465,True
+snr_0,0,consistency gain over SRP,consistency_only,srp_phat_fair,post_ms_per_sample,0,,,,False
+snr_0,0,consistency gain over SRP,consistency_only,srp_phat_fair,precision_5,10,-0.006499206364600002,-0.009525686962110104,-0.0034727257670899,True
+snr_0,0,consistency gain over SRP,consistency_only,srp_phat_fair,recall_5,10,-0.009116666666699986,-0.011940478478602374,-0.006292854854797598,True
+snr_0,0,consistency gain over SRP,consistency_only,srp_phat_fair,source_count_mae,10,0.019625,0.0013557076282680429,0.03789429237173196,True
+snr_0,0,consistency gain over SRP,consistency_only,srp_phat_fair,total_ms_per_sample,0,,,,False
+snr_0,0,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,f1_5,10,0.09610116432230001,0.09259721281993893,0.09960511582466108,True
+snr_0,0,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,frontend_ms_per_sample,0,,,,False
+snr_0,0,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,matched_mae_deg,10,-4.986753108149999,-5.4803285605826675,-4.493177655717331,True
+snr_0,0,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,mean_predictions,10,0.10165000000000002,0.06594110099252902,0.137358899007471,True
+snr_0,0,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,pmae5_deg,10,-9.158056812499998,-9.526561726943026,-8.78955189805697,True
+snr_0,0,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,post_ms_per_sample,10,2.17675939115,2.110897657273784,2.2426211250262162,True
+snr_0,0,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,precision_5,10,0.08800053173620001,0.08318223849338628,0.09281882497901374,True
+snr_0,0,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,recall_5,10,0.10386666666649999,0.09970709576772943,0.10802623756527055,True
+snr_0,0,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,source_count_mae,10,-0.10164999999999999,-0.137358899007471,-0.06594110099252896,True
+snr_0,0,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,total_ms_per_sample,0,,,,False
+snr_0,0,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,f1_5,10,0.15187035850699998,0.1501861923030685,0.15355452471093145,True
+snr_0,0,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,frontend_ms_per_sample,0,,,,False
+snr_0,0,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,matched_mae_deg,10,-8.371349152590001,-8.505205412401066,-8.237492892778937,True
+snr_0,0,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,mean_predictions,10,0.024124999999999997,0.009899503927312326,0.038350496072687666,True
+snr_0,0,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,pmae5_deg,10,-13.58499136579,-13.765564124295881,-13.404418607284118,True
+snr_0,0,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,post_ms_per_sample,10,2.1940348817000004,2.1795421864558184,2.2085275769441823,True
+snr_0,0,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,precision_5,10,0.1502024250857,0.14836450595917244,0.15204034421222756,True
+snr_0,0,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,recall_5,10,0.15351666666690003,0.15146835044328802,0.15556498289051204,True
+snr_0,0,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,source_count_mae,10,-0.024125,-0.038350496072687666,-0.009899503927312335,True
+snr_0,0,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,total_ms_per_sample,0,,,,False
+snr_0,0,operator vs consistency,srp_cross_spectral_rerank,consistency_only,f1_5,10,0.1596953717536,0.15787154971587533,0.16151919379132465,True
+snr_0,0,operator vs consistency,srp_cross_spectral_rerank,consistency_only,frontend_ms_per_sample,0,,,,False
+snr_0,0,operator vs consistency,srp_cross_spectral_rerank,consistency_only,matched_mae_deg,10,-8.305041239370002,-8.639687880136982,-7.970394598603022,True
+snr_0,0,operator vs consistency,srp_cross_spectral_rerank,consistency_only,mean_predictions,10,0.04375,0.026607742123214227,0.06089225787678577,True
+snr_0,0,operator vs consistency,srp_cross_spectral_rerank,consistency_only,pmae5_deg,10,-14.402483098210002,-14.540101196431422,-14.264864999988582,True
+snr_0,0,operator vs consistency,srp_cross_spectral_rerank,consistency_only,post_ms_per_sample,0,,,,False
+snr_0,0,operator vs consistency,srp_cross_spectral_rerank,consistency_only,precision_5,10,0.15670163145029997,0.15402414704634654,0.1593791158542534,True
+snr_0,0,operator vs consistency,srp_cross_spectral_rerank,consistency_only,recall_5,10,0.1626333333336,0.16109382253300258,0.16417284413419742,True
+snr_0,0,operator vs consistency,srp_cross_spectral_rerank,consistency_only,source_count_mae,10,-0.04375,-0.0608922578767858,-0.026607742123214196,True
+snr_0,0,operator vs consistency,srp_cross_spectral_rerank,consistency_only,total_ms_per_sample,0,,,,False
+snr_5,5,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,f1_5,10,0.011142103422800009,0.009526434759245347,0.01275777208635467,True
+snr_5,5,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,frontend_ms_per_sample,0,,,,False
+snr_5,5,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,matched_mae_deg,10,-0.7768640880499997,-1.3616345130848146,-0.1920936630151847,True
+snr_5,5,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,mean_predictions,10,0.003550000000000031,-0.052918518411429256,0.06001851841142932,False
+snr_5,5,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,pmae5_deg,10,-1.0131417671699996,-1.6809255844396156,-0.3453579499003836,True
+snr_5,5,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,post_ms_per_sample,0,,,,False
+snr_5,5,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,precision_5,10,0.010738901918,0.004316278010064857,0.017161525825935144,True
+snr_5,5,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,recall_5,10,0.01140000000000001,0.0038859248154087993,0.018914075184591223,True
+snr_5,5,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,source_count_mae,10,-0.00355,-0.060018518411429335,0.05291851841142934,False
+snr_5,5,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,total_ms_per_sample,0,,,,False
+snr_5,5,consistency gain over SRP,consistency_only,srp_phat_fair,f1_5,10,0.0105022385153,0.008935130850857656,0.012069346179742342,True
+snr_5,5,consistency gain over SRP,consistency_only,srp_phat_fair,frontend_ms_per_sample,0,,,,False
+snr_5,5,consistency gain over SRP,consistency_only,srp_phat_fair,matched_mae_deg,10,-0.8750401563499999,-1.5616211851207367,-0.18845912757926309,True
+snr_5,5,consistency gain over SRP,consistency_only,srp_phat_fair,mean_predictions,10,-0.013124999999999965,-0.08020739281593413,0.053957392815934195,False
+snr_5,5,consistency gain over SRP,consistency_only,srp_phat_fair,pmae5_deg,10,-0.7810655534500004,-1.5560301471121498,-0.006100959787851079,True
+snr_5,5,consistency gain over SRP,consistency_only,srp_phat_fair,post_ms_per_sample,0,,,,False
+snr_5,5,consistency gain over SRP,consistency_only,srp_phat_fair,precision_5,10,0.012243802411799986,0.004406203960870637,0.020081400862729335,True
+snr_5,5,consistency gain over SRP,consistency_only,srp_phat_fair,recall_5,10,0.008833333333300008,9.69494932319577e-05,0.017569717173368058,True
+snr_5,5,consistency gain over SRP,consistency_only,srp_phat_fair,source_count_mae,10,0.013124999999999998,-0.05395739281593413,0.08020739281593413,False
+snr_5,5,consistency gain over SRP,consistency_only,srp_phat_fair,total_ms_per_sample,0,,,,False
+snr_5,5,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,f1_5,10,0.07495066970000001,0.0736675606126785,0.07623377878732153,True
+snr_5,5,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,frontend_ms_per_sample,0,,,,False
+snr_5,5,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,matched_mae_deg,10,-3.0813242264799996,-3.3971242836959368,-2.7655241692640624,True
+snr_5,5,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,mean_predictions,10,0.21045000000000003,0.19194461878016328,0.22895538121983677,True
+snr_5,5,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,pmae5_deg,10,-8.800823033819999,-9.02231607475199,-8.579329992888008,True
+snr_5,5,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,post_ms_per_sample,10,2.2835831358,2.2436643593671235,2.323501912232876,True
+snr_5,5,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,precision_5,10,0.048116425057100023,0.04524846706075459,0.05098438305344546,True
+snr_5,5,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,recall_5,10,0.09987500000010004,0.09735752853663611,0.10239247146356396,True
+snr_5,5,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,source_count_mae,10,-0.21044999999999997,-0.22895538121983675,-0.1919446187801632,True
+snr_5,5,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,total_ms_per_sample,0,,,,False
+snr_5,5,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,f1_5,10,0.12018897251780003,0.11654580918263592,0.12383213585296414,True
+snr_5,5,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,frontend_ms_per_sample,0,,,,False
+snr_5,5,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,matched_mae_deg,10,-7.692439286830002,-8.32914608034284,-7.055732493317163,True
+snr_5,5,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,mean_predictions,10,0.08130000000000001,0.02779854834707604,0.13480145165292398,True
+snr_5,5,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,pmae5_deg,10,-11.50866477568,-12.26000856830908,-10.757320983050919,True
+snr_5,5,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,post_ms_per_sample,10,2.2589825487999997,2.190236064361046,2.3277290332389535,True
+snr_5,5,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,precision_5,10,0.11035867837120002,0.1042865773161752,0.11643077942622483,True
+snr_5,5,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,recall_5,10,0.1295416666669,0.12109214552520033,0.1379911878085997,True
+snr_5,5,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,source_count_mae,10,-0.08130000000000001,-0.13480145165292395,-0.02779854834707607,True
+snr_5,5,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,total_ms_per_sample,0,,,,False
+snr_5,5,operator vs consistency,srp_cross_spectral_rerank,consistency_only,f1_5,10,0.10968673400250002,0.10628516269535086,0.11308830530964918,True
+snr_5,5,operator vs consistency,srp_cross_spectral_rerank,consistency_only,frontend_ms_per_sample,0,,,,False
+snr_5,5,operator vs consistency,srp_cross_spectral_rerank,consistency_only,matched_mae_deg,10,-6.81739913048,-7.467250340905435,-6.167547920054565,True
+snr_5,5,operator vs consistency,srp_cross_spectral_rerank,consistency_only,mean_predictions,10,0.09442499999999998,0.04452646635717794,0.14432353364282202,True
+snr_5,5,operator vs consistency,srp_cross_spectral_rerank,consistency_only,pmae5_deg,10,-10.727599222230001,-11.382976013262992,-10.07222243119701,True
+snr_5,5,operator vs consistency,srp_cross_spectral_rerank,consistency_only,post_ms_per_sample,0,,,,False
+snr_5,5,operator vs consistency,srp_cross_spectral_rerank,consistency_only,precision_5,10,0.09811487595940002,0.0915952642021055,0.10463448771669455,True
+snr_5,5,operator vs consistency,srp_cross_spectral_rerank,consistency_only,recall_5,10,0.12070833333360001,0.11332891571201407,0.12808775095518593,True
+snr_5,5,operator vs consistency,srp_cross_spectral_rerank,consistency_only,source_count_mae,10,-0.09442500000000001,-0.14432353364282202,-0.044526466357178,True
+snr_5,5,operator vs consistency,srp_cross_spectral_rerank,consistency_only,total_ms_per_sample,0,,,,False
+snr_10,10,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,f1_5,10,0.038549829230900015,0.03742678089952563,0.0396728775622744,True
+snr_10,10,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,frontend_ms_per_sample,0,,,,False
+snr_10,10,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,matched_mae_deg,10,-4.135778104732,-4.617072434177337,-3.654483775286663,True
+snr_10,10,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,mean_predictions,10,-0.06719999999999993,-0.09891861562636453,-0.03548138437363532,True
+snr_10,10,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,pmae5_deg,10,-2.51809093409,-2.9398931506119856,-2.0962887175680143,True
+snr_10,10,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,post_ms_per_sample,0,,,,False
+snr_10,10,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,precision_5,10,0.049537538768799995,0.044595516426570544,0.054479561111029445,True
+snr_10,10,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,recall_5,10,0.028075000000000006,0.023349082811849605,0.032800917188150404,True
+snr_10,10,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,source_count_mae,10,0.06720000000000001,0.03548138437363543,0.09891861562636459,True
+snr_10,10,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,total_ms_per_sample,0,,,,False
+snr_10,10,consistency gain over SRP,consistency_only,srp_phat_fair,f1_5,10,0.04949069543750001,0.048374195786255916,0.0506071950887441,True
+snr_10,10,consistency gain over SRP,consistency_only,srp_phat_fair,frontend_ms_per_sample,0,,,,False
+snr_10,10,consistency gain over SRP,consistency_only,srp_phat_fair,matched_mae_deg,10,-3.8738886886620003,-4.382261795283635,-3.3655155820403655,True
+snr_10,10,consistency gain over SRP,consistency_only,srp_phat_fair,mean_predictions,10,0.018425000000000136,-0.01631495642010273,0.053164956420103,False
+snr_10,10,consistency gain over SRP,consistency_only,srp_phat_fair,pmae5_deg,10,-4.646219321839001,-5.112087391533299,-4.180351252144703,True
+snr_10,10,consistency gain over SRP,consistency_only,srp_phat_fair,post_ms_per_sample,0,,,,False
+snr_10,10,consistency gain over SRP,consistency_only,srp_phat_fair,precision_5,10,0.04695157329840003,0.041529711354021066,0.052373435242778994,True
+snr_10,10,consistency gain over SRP,consistency_only,srp_phat_fair,recall_5,10,0.05189999999989999,0.04667858422006508,0.0571214157797349,True
+snr_10,10,consistency gain over SRP,consistency_only,srp_phat_fair,source_count_mae,10,-0.018425,-0.053164956420102896,0.0163149564201029,False
+snr_10,10,consistency gain over SRP,consistency_only,srp_phat_fair,total_ms_per_sample,0,,,,False
+snr_10,10,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,f1_5,10,0.028825770093300028,0.02509037835404022,0.03256116183255984,True
+snr_10,10,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,frontend_ms_per_sample,0,,,,False
+snr_10,10,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,matched_mae_deg,10,0.5120218138420002,0.04475946456237978,0.9792841631216206,True
+snr_10,10,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,mean_predictions,10,0.18114999999999992,0.16272826713535438,0.19957173286464547,True
+snr_10,10,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,pmae5_deg,10,-4.857850682804,-5.194962831303551,-4.520738534304449,True
+snr_10,10,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,post_ms_per_sample,10,2.385476496,2.3424498960494504,2.4285030959505494,True
+snr_10,10,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,precision_5,10,0.0008727709811000128,-0.004657811547758371,0.006403353509958397,False
+snr_10,10,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,recall_5,10,0.05505833333310001,0.05126447115571976,0.05885219551048025,True
+snr_10,10,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,source_count_mae,10,-0.18115,-0.19957173286464558,-0.16272826713535443,True
+snr_10,10,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,total_ms_per_sample,0,,,,False
+snr_10,10,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,f1_5,10,0.04834351608370002,0.04510283823034027,0.05158419393705978,True
+snr_10,10,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,frontend_ms_per_sample,0,,,,False
+snr_10,10,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,matched_mae_deg,10,-3.2958326532920004,-3.8625908206568265,-2.7290744859271743,True
+snr_10,10,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,mean_predictions,10,0.04947500000000007,0.01920535511523254,0.0797446448847676,True
+snr_10,10,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,pmae5_deg,10,-4.946429361763,-5.392281513713321,-4.500577209812679,True
+snr_10,10,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,post_ms_per_sample,10,2.268058098,2.174265026641364,2.361851169358636,True
+snr_10,10,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,precision_5,10,0.04097618013740003,0.03494776871692019,0.04700459155787987,True
+snr_10,10,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,recall_5,10,0.05550833333330002,0.050524986853529234,0.060491679813070805,True
+snr_10,10,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,source_count_mae,10,-0.049475,-0.07974464488476753,-0.01920535511523247,True
+snr_10,10,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,total_ms_per_sample,0,,,,False
+snr_10,10,operator vs consistency,srp_cross_spectral_rerank,consistency_only,f1_5,10,-0.0011471793537999875,-0.003737688777812398,0.0014433300702124232,False
+snr_10,10,operator vs consistency,srp_cross_spectral_rerank,consistency_only,frontend_ms_per_sample,0,,,,False
+snr_10,10,operator vs consistency,srp_cross_spectral_rerank,consistency_only,matched_mae_deg,10,0.5780560353699998,0.23838695962151601,0.9177251111184836,True
+snr_10,10,operator vs consistency,srp_cross_spectral_rerank,consistency_only,mean_predictions,10,0.031049999999999932,0.015414136895185948,0.046685863104813916,True
+snr_10,10,operator vs consistency,srp_cross_spectral_rerank,consistency_only,pmae5_deg,10,-0.30021003992399964,-0.5916651580146082,-0.00875492183339105,True
+snr_10,10,operator vs consistency,srp_cross_spectral_rerank,consistency_only,post_ms_per_sample,0,,,,False
+snr_10,10,operator vs consistency,srp_cross_spectral_rerank,consistency_only,precision_5,10,-0.005975393160999998,-0.009817666334810975,-0.002133119987189021,True
+snr_10,10,operator vs consistency,srp_cross_spectral_rerank,consistency_only,recall_5,10,0.003608333333400027,0.0003400419763798985,0.006876624690420155,True
+snr_10,10,operator vs consistency,srp_cross_spectral_rerank,consistency_only,source_count_mae,10,-0.03105,-0.04668586310481404,-0.015414136895185965,True
+snr_10,10,operator vs consistency,srp_cross_spectral_rerank,consistency_only,total_ms_per_sample,0,,,,False
+snr_20,20,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,f1_5,10,0.029567487837899996,0.027943737179754288,0.031191238496045704,True
+snr_20,20,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,frontend_ms_per_sample,0,,,,False
+snr_20,20,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,matched_mae_deg,10,-4.287219919498,-4.471275549621123,-4.1031642893748765,True
+snr_20,20,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,mean_predictions,10,-0.13354999999999992,-0.14589603920321093,-0.12120396079678891,True
+snr_20,20,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,pmae5_deg,10,-0.7308488819200001,-0.9645138089407748,-0.4971839548992254,True
+snr_20,20,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,post_ms_per_sample,0,,,,False
+snr_20,20,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,precision_5,10,0.05262764231759999,0.0501925331261773,0.05506275150902268,True
+snr_20,20,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,recall_5,10,0.008033333333199989,0.005419224635978743,0.010647442030421235,True
+snr_20,20,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,source_count_mae,10,0.13355,0.121203960796789,0.145896039203211,True
+snr_20,20,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,total_ms_per_sample,0,,,,False
+snr_20,20,consistency gain over SRP,consistency_only,srp_phat_fair,f1_5,10,0.05569813212889999,0.054086998517974126,0.05730926573982586,True
+snr_20,20,consistency gain over SRP,consistency_only,srp_phat_fair,frontend_ms_per_sample,0,,,,False
+snr_20,20,consistency gain over SRP,consistency_only,srp_phat_fair,matched_mae_deg,10,-4.167686052936999,-4.3539928537489105,-3.9813792521250866,True
+snr_20,20,consistency gain over SRP,consistency_only,srp_phat_fair,mean_predictions,10,0.028800000000000114,0.01629551262927237,0.04130448737072786,True
+snr_20,20,consistency gain over SRP,consistency_only,srp_phat_fair,pmae5_deg,10,-5.388680045622,-5.618525849294003,-5.1588342419499975,True
+snr_20,20,consistency gain over SRP,consistency_only,srp_phat_fair,post_ms_per_sample,0,,,,False
+snr_20,20,consistency gain over SRP,consistency_only,srp_phat_fair,precision_5,10,0.051214888972700004,0.048707989831890224,0.053721788113509784,True
+snr_20,20,consistency gain over SRP,consistency_only,srp_phat_fair,recall_5,10,0.06010833333329997,0.05753427997248574,0.0626823866941142,True
+snr_20,20,consistency gain over SRP,consistency_only,srp_phat_fair,source_count_mae,10,-0.028800000000000003,-0.041304487370727776,-0.01629551262927223,True
+snr_20,20,consistency gain over SRP,consistency_only,srp_phat_fair,total_ms_per_sample,0,,,,False
+snr_20,20,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,f1_5,10,-0.0021490938859999977,-0.004636059208998986,0.00033787143699899125,False
+snr_20,20,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,frontend_ms_per_sample,0,,,,False
+snr_20,20,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,matched_mae_deg,10,2.7372260221059994,2.4529933416651373,3.0214587025468616,True
+snr_20,20,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,mean_predictions,10,0.14195000000000002,0.12667373793367442,0.15722626206632562,True
+snr_20,20,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,pmae5_deg,10,-1.749123732254,-2.0767089676640684,-1.4215384968439317,True
+snr_20,20,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,post_ms_per_sample,10,2.2608509223,2.216753662456989,2.304948182143011,True
+snr_20,20,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,precision_5,10,-0.02535271377260001,-0.028568697336037167,-0.022136730209162854,True
+snr_20,20,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,recall_5,10,0.019933333333199986,0.01618778476896867,0.0236788818974313,True
+snr_20,20,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,source_count_mae,10,-0.14195,-0.15722626206632556,-0.12667373793367442,True
+snr_20,20,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,total_ms_per_sample,0,,,,False
+snr_20,20,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,f1_5,10,0.015170438929500008,0.013193256763364226,0.01714762109563579,True
+snr_20,20,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,frontend_ms_per_sample,0,,,,False
+snr_20,20,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,matched_mae_deg,10,-0.6940183067119999,-0.8746815902546297,-0.5133550231693702,True
+snr_20,20,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,mean_predictions,10,0.03475000000000006,0.02302060664516228,0.046479393354837834,True
+snr_20,20,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,pmae5_deg,10,-1.836158892642,-2.1014197823907264,-1.5708980028932737,True
+snr_20,20,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,post_ms_per_sample,10,2.1840923664000003,2.1619944012326844,2.206190331567316,True
+snr_20,20,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,precision_5,10,0.009706542619799996,0.007311477346929435,0.012101607892670558,True
+snr_20,20,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,recall_5,10,0.020558333333299983,0.017592280783036218,0.02352438588356375,True
+snr_20,20,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,source_count_mae,10,-0.03475,-0.0464793933548378,-0.023020606645162207,True
+snr_20,20,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,total_ms_per_sample,0,,,,False
+snr_20,20,operator vs consistency,srp_cross_spectral_rerank,consistency_only,f1_5,10,-0.040527693199399986,-0.042145251328416566,-0.038910135070383406,True
+snr_20,20,operator vs consistency,srp_cross_spectral_rerank,consistency_only,frontend_ms_per_sample,0,,,,False
+snr_20,20,operator vs consistency,srp_cross_spectral_rerank,consistency_only,matched_mae_deg,10,3.473667746225,3.334637090201278,3.612698402248722,True
+snr_20,20,operator vs consistency,srp_cross_spectral_rerank,consistency_only,mean_predictions,10,0.005949999999999944,0.0027124007529018435,0.009187599247098045,True
+snr_20,20,operator vs consistency,srp_cross_spectral_rerank,consistency_only,pmae5_deg,10,3.5525211529800003,3.386416260141547,3.7186260458184535,True
+snr_20,20,operator vs consistency,srp_cross_spectral_rerank,consistency_only,post_ms_per_sample,0,,,,False
+snr_20,20,operator vs consistency,srp_cross_spectral_rerank,consistency_only,precision_5,10,-0.0415083463529,-0.04304475571636704,-0.039971936989432966,True
+snr_20,20,operator vs consistency,srp_cross_spectral_rerank,consistency_only,recall_5,10,-0.03954999999999999,-0.04140434038996228,-0.03769565961003769,True
+snr_20,20,operator vs consistency,srp_cross_spectral_rerank,consistency_only,source_count_mae,10,-0.0059499999999999996,-0.009187599247098032,-0.002712400752901967,True
+snr_20,20,operator vs consistency,srp_cross_spectral_rerank,consistency_only,total_ms_per_sample,0,,,,False
+snr_30,30,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,f1_5,10,0.026459591561899996,0.02514591587314938,0.027773267250650612,True
+snr_30,30,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,frontend_ms_per_sample,0,,,,False
+snr_30,30,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,matched_mae_deg,10,-3.9890877976599994,-4.210889530608269,-3.7672860647117297,True
+snr_30,30,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,mean_predictions,10,-0.13025000000000006,-0.14608622220160059,-0.11441377779839954,True
+snr_30,30,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,pmae5_deg,10,-0.4946202168280001,-0.7883996756859251,-0.2008407579700751,True
+snr_30,30,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,post_ms_per_sample,0,,,,False
+snr_30,30,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,precision_5,10,0.049047769120899996,0.04679961561483115,0.051295922626968846,True
+snr_30,30,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,recall_5,10,0.005383333333000007,0.0020993555867660023,0.00866731107923401,True
+snr_30,30,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,source_count_mae,10,0.13025000000000003,0.11441377779839954,0.14608622220160053,True
+snr_30,30,SRP×consistency gain over SRP,srp_x_consistency,srp_phat_fair,total_ms_per_sample,0,,,,False
+snr_30,30,consistency gain over SRP,consistency_only,srp_phat_fair,f1_5,10,0.05339833724709999,0.052040710281869705,0.054755964212330276,True
+snr_30,30,consistency gain over SRP,consistency_only,srp_phat_fair,frontend_ms_per_sample,0,,,,False
+snr_30,30,consistency gain over SRP,consistency_only,srp_phat_fair,matched_mae_deg,10,-3.9630867505519993,-4.175869434240728,-3.7503040668632703,True
+snr_30,30,consistency gain over SRP,consistency_only,srp_phat_fair,mean_predictions,10,0.03199999999999994,0.014687763470664882,0.049312236529334995,True
+snr_30,30,consistency gain over SRP,consistency_only,srp_phat_fair,pmae5_deg,10,-5.231040430959,-5.552349516109142,-4.909731345808859,True
+snr_30,30,consistency gain over SRP,consistency_only,srp_phat_fair,post_ms_per_sample,0,,,,False
+snr_30,30,consistency gain over SRP,consistency_only,srp_phat_fair,precision_5,10,0.0483640640767,0.045974947047480196,0.0507531811059198,True
+snr_30,30,consistency gain over SRP,consistency_only,srp_phat_fair,recall_5,10,0.0583333333333,0.05474035744699098,0.06192630921960902,True
+snr_30,30,consistency gain over SRP,consistency_only,srp_phat_fair,source_count_mae,10,-0.032,-0.049312236529335016,-0.014687763470664982,True
+snr_30,30,consistency gain over SRP,consistency_only,srp_phat_fair,total_ms_per_sample,0,,,,False
+snr_30,30,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,f1_5,10,-0.00631852372280004,-0.008196738092276489,-0.004440309353323591,True
+snr_30,30,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,frontend_ms_per_sample,0,,,,False
+snr_30,30,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,matched_mae_deg,10,2.8316789667249997,2.5468082327401027,3.116549700709897,True
+snr_30,30,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,mean_predictions,10,0.12665000000000007,0.11531686604319592,0.13798313395680423,True
+snr_30,30,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,pmae5_deg,10,-1.1795189484089998,-1.4342232402690713,-0.9248146565489284,True
+snr_30,30,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,post_ms_per_sample,10,2.2597194651250003,2.217146561827923,2.3022923684220777,True
+snr_30,30,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,precision_5,10,-0.027058728624600015,-0.029317372253298436,-0.024800084995901594,True
+snr_30,30,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,recall_5,10,0.0135333333334,0.010612738752353645,0.016453927914446356,True
+snr_30,30,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,source_count_mae,10,-0.12664999999999998,-0.13798313395680417,-0.1153168660431958,True
+snr_30,30,operator gain over CNN,cnn_srp_plain_cross_spectral_rerank,cnn_srp_plain,total_ms_per_sample,0,,,,False
+snr_30,30,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,f1_5,10,0.011559292604899995,0.009611636194693313,0.013506949015106677,True
+snr_30,30,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,frontend_ms_per_sample,0,,,,False
+snr_30,30,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,matched_mae_deg,10,-0.33380972949099996,-0.6247825887136444,-0.042836870268355476,True
+snr_30,30,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,mean_predictions,10,0.03844999999999996,0.022339065902513812,0.054560934097486115,True
+snr_30,30,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,pmae5_deg,10,-1.56716362212,-1.8732852368991026,-1.2610420073408974,True
+snr_30,30,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,post_ms_per_sample,10,2.1910842962499997,2.1770349036776477,2.2051336888223516,True
+snr_30,30,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,precision_5,10,0.005457833671400014,0.0025092545266330105,0.008406412816167018,True
+snr_30,30,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,recall_5,10,0.017558333333200005,0.014131511812636412,0.020985154853763597,True
+snr_30,30,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,source_count_mae,10,-0.03845,-0.054560934097486136,-0.02233906590251386,True
+snr_30,30,operator gain over SRP,srp_cross_spectral_rerank,srp_phat_fair,total_ms_per_sample,0,,,,False
+snr_30,30,operator vs consistency,srp_cross_spectral_rerank,consistency_only,f1_5,10,-0.04183904464219999,-0.04338148636533357,-0.040296602919066414,True
+snr_30,30,operator vs consistency,srp_cross_spectral_rerank,consistency_only,frontend_ms_per_sample,0,,,,False
+snr_30,30,operator vs consistency,srp_cross_spectral_rerank,consistency_only,matched_mae_deg,10,3.629277021061,3.482544140339917,3.7760099017820834,True
+snr_30,30,operator vs consistency,srp_cross_spectral_rerank,consistency_only,mean_predictions,10,0.0064500000000000226,0.0034983399692356805,0.009401660030764364,True
+snr_30,30,operator vs consistency,srp_cross_spectral_rerank,consistency_only,pmae5_deg,10,3.6638768088390004,3.4966664601750908,3.83108715750291,True
+snr_30,30,operator vs consistency,srp_cross_spectral_rerank,consistency_only,post_ms_per_sample,0,,,,False
+snr_30,30,operator vs consistency,srp_cross_spectral_rerank,consistency_only,precision_5,10,-0.042906230405299985,-0.04422719589581193,-0.04158526491478804,True
+snr_30,30,operator vs consistency,srp_cross_spectral_rerank,consistency_only,recall_5,10,-0.040775000000099995,-0.04264204117315319,-0.0389079588270468,True
+snr_30,30,operator vs consistency,srp_cross_spectral_rerank,consistency_only,source_count_mae,10,-0.00645,-0.009401660030764328,-0.0034983399692356714,True
+snr_30,30,operator vs consistency,srp_cross_spectral_rerank,consistency_only,total_ms_per_sample,0,,,,False
